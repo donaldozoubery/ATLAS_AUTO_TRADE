@@ -1,0 +1,1109 @@
+01/01/2026 00:00:00.000 | Info | CBot instance [Algo 2026, XAUUSD, m1] started.
+02/01/2026 00:00:00.000 | Info | === BOT 2026 Demarre ===
+02/01/2026 00:00:00.000 | Info | Mode: Intraday
+02/01/2026 00:00:00.000 | Info | Symbol: XAUUSD
+02/01/2026 00:00:00.000 | Info | Risk: 0,5%
+02/01/2026 00:00:00.000 | Info | ADX Threshold: 25
+02/01/2026 00:14:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+02/01/2026 00:14:00.000 | Info | Tentative trade: BUY 1 lots | SL:4345,295714285714 TP:4356,018571428572
+02/01/2026 00:14:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4345, TP: 4356)
+02/01/2026 00:14:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4345, TP: 4356) SUCCEEDED, Position PID1
+02/01/2026 00:14:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4348,87 | Regime:Range Trend:Buy
+02/01/2026 01:40:00.000 | Info | DEBUG - EMA:4348,32/4336,70 | Vol:0,32 | Regime:Range | Trend:Buy | Trades:1
+02/01/2026 03:20:00.000 | Info | DEBUG - EMA:4360,71/4348,64 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:1
+02/01/2026 03:20:00.000 | Info | Range etroit - pas de trade
+02/01/2026 05:00:00.000 | Info | DEBUG - EMA:4373,34/4364,33 | Vol:0,21 | Regime:Range | Trend:Buy | Trades:1
+02/01/2026 06:40:00.000 | Info | DEBUG - EMA:4377,48/4372,76 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:1
+02/01/2026 06:40:00.000 | Info | Range etroit - pas de trade
+02/01/2026 08:20:00.000 | Info | DEBUG - EMA:4381,55/4376,63 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:1
+02/01/2026 08:47:00.000 | Info | GAIN - Pertes consecutives reset
+02/01/2026 08:47:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+02/01/2026 08:47:00.000 | Info | Tentative trade: BUY 1 lots | SL:4392,647142857143 TP:4400,725714285714
+02/01/2026 08:47:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4393, TP: 4401)
+02/01/2026 08:47:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4393, TP: 4401) SUCCEEDED, Position PID2
+02/01/2026 08:47:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4395,34 | Regime:Range Trend:Buy
+02/01/2026 10:00:00.000 | Info | DEBUG - EMA:4387,83/4384,03 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:2
+02/01/2026 10:00:00.000 | Info | Range etroit - pas de trade
+02/01/2026 11:40:00.000 | Info | DEBUG - EMA:4394,56/4390,05 | Vol:0,27 | Regime:Range | Trend:Buy | Trades:2
+02/01/2026 13:20:00.000 | Info | DEBUG - EMA:4395,52/4392,65 | Vol:0,31 | Regime:Range | Trend:Buy | Trades:2
+02/01/2026 13:20:00.000 | Info | Range etroit - pas de trade
+02/01/2026 14:36:00.000 | Info | PERTE - Pertes consecutives: 1
+02/01/2026 14:36:00.000 | Info | Arret drawdown: 27,47% > 2%
+02/01/2026 15:00:00.000 | Info | DEBUG - EMA:4360,78/4375,10 | Vol:0,76 | Regime:Range | Trend:Sell | Trades:2
+02/01/2026 16:40:00.000 | Info | DEBUG - EMA:4325,10/4346,87 | Vol:0,72 | Regime:Range | Trend:Sell | Trades:2
+02/01/2026 18:20:00.000 | Info | DEBUG - EMA:4321,32/4332,60 | Vol:0,55 | Regime:Range | Trend:Sell | Trades:2
+02/01/2026 20:00:00.000 | Info | DEBUG - EMA:4320,04/4324,03 | Vol:0,30 | Regime:Range | Trend:Sell | Trades:2
+02/01/2026 21:40:00.000 | Info | DEBUG - EMA:4328,54/4326,25 | Vol:0,14 | Regime:Range | Trend:Buy | Trades:2
+03/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=101,17000000000002
+04/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=101,17000000000002
+05/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=101,17000000000002
+05/01/2026 00:12:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+05/01/2026 00:12:00.000 | Info | Tentative trade: BUY 1 lots | SL:4374,321428571428 TP:4386,707142857143
+05/01/2026 00:12:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4374, TP: 4387)
+05/01/2026 00:12:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4374, TP: 4387) SUCCEEDED, Position PID3
+05/01/2026 00:12:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4378,45 | Regime:Range Trend:Buy
+05/01/2026 00:24:00.000 | Info | DEBUG - EMA:4373,51/4351,59 | Vol:0,43 | Regime:Range | Trend:Buy | Trades:1
+05/01/2026 00:24:00.000 | Info | Range avec momentum - RSI: 71,42702877628854
+05/01/2026 00:24:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+05/01/2026 02:04:00.000 | Info | DEBUG - EMA:4398,66/4380,88 | Vol:0,63 | Regime:Range | Trend:Buy | Trades:1
+05/01/2026 02:54:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+05/01/2026 03:44:00.000 | Info | DEBUG - EMA:4407,39/4396,42 | Vol:0,31 | Regime:Range | Trend:Buy | Trades:1
+05/01/2026 03:44:00.000 | Info | Range etroit - pas de trade
+05/01/2026 05:24:00.000 | Info | DEBUG - EMA:4406,44/4402,13 | Vol:0,22 | Regime:Range | Trend:Buy | Trades:1
+05/01/2026 06:14:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+05/01/2026 06:26:00.000 | Info | GAIN - Pertes consecutives reset
+05/01/2026 06:26:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+05/01/2026 06:26:00.000 | Info | Tentative trade: BUY 1 lots | SL:4421,677142857144 TP:4432,725714285714
+05/01/2026 06:26:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4422, TP: 4433)
+05/01/2026 06:26:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4422, TP: 4433) SUCCEEDED, Position PID4
+05/01/2026 06:26:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4425,36 | Regime:Range Trend:Buy
+05/01/2026 07:04:00.000 | Info | DEBUG - EMA:4419,60/4411,66 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:2
+05/01/2026 07:04:00.000 | Info | Range etroit - pas de trade
+05/01/2026 08:44:00.000 | Info | DEBUG - EMA:4425,54/4419,36 | Vol:0,33 | Regime:Range | Trend:Buy | Trades:2
+05/01/2026 10:24:00.000 | Info | DEBUG - EMA:4432,98/4427,79 | Vol:0,19 | Regime:Range | Trend:Buy | Trades:2
+05/01/2026 10:24:00.000 | Info | Range etroit - pas de trade
+05/01/2026 12:04:00.000 | Info | DEBUG - EMA:4423,40/4427,35 | Vol:0,36 | Regime:Range | Trend:Sell | Trades:2
+05/01/2026 13:44:00.000 | Info | DEBUG - EMA:4409,85/4417,11 | Vol:0,61 | Regime:Range | Trend:Sell | Trades:2
+05/01/2026 13:44:00.000 | Info | Range etroit - pas de trade
+05/01/2026 15:24:00.000 | Info | DEBUG - EMA:4442,07/4427,84 | Vol:0,63 | Regime:Range | Trend:Buy | Trades:2
+05/01/2026 17:04:00.000 | Info | DEBUG - EMA:4444,86/4438,64 | Vol:0,65 | Regime:Range | Trend:Buy | Trades:2
+05/01/2026 17:04:00.000 | Info | Range avec momentum - RSI: 29,38163828569948
+05/01/2026 17:04:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+05/01/2026 18:44:00.000 | Info | DEBUG - EMA:4443,94/4441,96 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:2
+05/01/2026 20:24:00.000 | Info | DEBUG - EMA:4443,37/4442,65 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:2
+05/01/2026 20:24:00.000 | Info | Range etroit - pas de trade
+05/01/2026 23:06:00.000 | Info | DEBUG - EMA:4448,15/4444,94 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:2
+05/01/2026 23:06:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+05/01/2026 23:56:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+06/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=154,40000000000003
+06/01/2026 00:46:00.000 | Info | DEBUG - EMA:4439,01/4442,82 | Vol:0,41 | Regime:Range | Trend:Sell | Trades:0
+06/01/2026 00:46:00.000 | Info | Range etroit - pas de trade
+06/01/2026 02:26:00.000 | Info | DEBUG - EMA:4452,10/4444,98 | Vol:0,32 | Regime:Range | Trend:Buy | Trades:0
+06/01/2026 02:26:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+06/01/2026 03:16:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+06/01/2026 04:06:00.000 | Info | DEBUG - EMA:4464,87/4456,05 | Vol:0,22 | Regime:Range | Trend:Buy | Trades:0
+06/01/2026 04:06:00.000 | Info | Range etroit - pas de trade
+06/01/2026 04:56:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+06/01/2026 05:18:00.000 | Info | GAIN - Pertes consecutives reset
+06/01/2026 05:31:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+06/01/2026 05:31:00.000 | Info | Tentative trade: BUY 1 lots | SL:4470,651428571429 TP:4476,137142857143
+06/01/2026 05:31:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4471, TP: 4476)
+06/01/2026 05:31:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4471, TP: 4476) SUCCEEDED, Position PID5
+06/01/2026 05:31:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4472,48 | Regime:Range Trend:Buy
+06/01/2026 05:46:00.000 | Info | DEBUG - EMA:4467,48/4463,05 | Vol:0,46 | Regime:Range | Trend:Buy | Trades:1
+06/01/2026 07:26:00.000 | Info | DEBUG - EMA:4465,13/4462,78 | Vol:0,31 | Regime:Range | Trend:Buy | Trades:1
+06/01/2026 07:26:00.000 | Info | Range avec momentum - RSI: 34,6186693036213
+06/01/2026 07:26:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+06/01/2026 09:06:00.000 | Info | DEBUG - EMA:4465,93/4464,39 | Vol:0,31 | Regime:Range | Trend:Buy | Trades:1
+06/01/2026 09:06:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+06/01/2026 10:46:00.000 | Info | DEBUG - EMA:4451,61/4456,50 | Vol:0,35 | Regime:Range | Trend:Sell | Trades:1
+06/01/2026 10:46:00.000 | Info | Range etroit - pas de trade
+06/01/2026 11:36:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+06/01/2026 12:26:00.000 | Info | DEBUG - EMA:4461,87/4458,05 | Vol:0,24 | Regime:Range | Trend:Buy | Trades:1
+06/01/2026 14:06:00.000 | Info | DEBUG - EMA:4464,01/4461,26 | Vol:0,40 | Regime:Range | Trend:Buy | Trades:1
+06/01/2026 14:06:00.000 | Info | Range etroit - pas de trade
+06/01/2026 14:56:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+06/01/2026 15:46:00.000 | Info | DEBUG - EMA:4476,43/4471,59 | Vol:0,79 | Regime:Range | Trend:Buy | Trades:1
+06/01/2026 17:26:00.000 | Info | DEBUG - EMA:4486,88/4479,82 | Vol:0,28 | Regime:Range | Trend:Buy | Trades:1
+06/01/2026 17:26:00.000 | Info | Range etroit - pas de trade
+06/01/2026 19:06:00.000 | Info | DEBUG - EMA:4487,36/4484,76 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:1
+06/01/2026 20:46:00.000 | Info | DEBUG - EMA:4486,06/4484,48 | Vol:0,23 | Regime:Range | Trend:Buy | Trades:1
+06/01/2026 20:46:00.000 | Info | Range avec momentum - RSI: 70,15018658408577
+06/01/2026 20:46:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+06/01/2026 21:36:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+06/01/2026 23:28:00.000 | Info | DEBUG - EMA:4497,29/4491,69 | Vol:0,21 | Regime:Range | Trend:Buy | Trades:1
+07/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=196,77
+07/01/2026 01:08:00.000 | Info | DEBUG - EMA:4487,29/4490,81 | Vol:0,77 | Regime:Range | Trend:Sell | Trades:0
+07/01/2026 01:08:00.000 | Info | Range avec momentum - RSI: 25,927054877676184
+07/01/2026 01:08:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+07/01/2026 02:48:00.000 | Info | DEBUG - EMA:4473,91/4479,03 | Vol:0,39 | Regime:Range | Trend:Sell | Trades:0
+07/01/2026 04:28:00.000 | Info | DEBUG - EMA:4471,93/4475,90 | Vol:0,39 | Regime:Range | Trend:Sell | Trades:0
+07/01/2026 04:28:00.000 | Info | Range avec momentum - RSI: 33,50945908790986
+07/01/2026 04:28:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+07/01/2026 06:08:00.000 | Info | DEBUG - EMA:4456,07/4465,59 | Vol:0,44 | Regime:Range | Trend:Sell | Trades:0
+07/01/2026 07:48:00.000 | Info | DEBUG - EMA:4454,95/4457,45 | Vol:0,37 | Regime:Range | Trend:Sell | Trades:0
+07/01/2026 07:48:00.000 | Info | Range avec momentum - RSI: 76,9970570728672
+07/01/2026 07:48:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+07/01/2026 08:38:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+07/01/2026 09:28:00.000 | Info | DEBUG - EMA:4465,34/4462,69 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:0
+07/01/2026 11:08:00.000 | Info | DEBUG - EMA:4464,26/4463,49 | Vol:0,23 | Regime:Range | Trend:Buy | Trades:0
+07/01/2026 11:08:00.000 | Info | Range etroit - pas de trade
+07/01/2026 12:48:00.000 | Info | DEBUG - EMA:4451,09/4456,07 | Vol:0,38 | Regime:Range | Trend:Sell | Trades:0
+07/01/2026 14:28:00.000 | Info | DEBUG - EMA:4447,35/4449,72 | Vol:0,63 | Regime:Range | Trend:Sell | Trades:0
+07/01/2026 14:28:00.000 | Info | Range etroit - pas de trade
+07/01/2026 15:15:00.000 | Info | PERTE - Pertes consecutives: 1
+07/01/2026 15:33:00.000 | Info | Arret drawdown: 28,94% > 2%
+07/01/2026 16:08:00.000 | Info | DEBUG - EMA:4444,10/4445,27 | Vol:0,50 | Regime:Range | Trend:Sell | Trades:0
+07/01/2026 17:48:00.000 | Info | DEBUG - EMA:4458,97/4454,34 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:0
+07/01/2026 19:28:00.000 | Info | DEBUG - EMA:4450,58/4452,66 | Vol:0,28 | Regime:Range | Trend:Sell | Trades:0
+07/01/2026 21:08:00.000 | Info | DEBUG - EMA:4455,84/4455,14 | Vol:0,35 | Regime:Range | Trend:Buy | Trades:0
+07/01/2026 23:50:00.000 | Info | DEBUG - EMA:4460,57/4457,34 | Vol:0,22 | Regime:Range | Trend:Buy | Trades:0
+08/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=139,83
+08/01/2026 00:01:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+08/01/2026 00:01:00.000 | Info | Tentative trade: BUY 1 lots | SL:4462,412857142857 TP:4467,414285714285
+08/01/2026 00:01:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4462, TP: 4467)
+08/01/2026 00:01:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4462, TP: 4467) SUCCEEDED, Position PID6
+08/01/2026 00:01:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4464,08 | Regime:Range Trend:Buy
+08/01/2026 00:40:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+08/01/2026 01:30:00.000 | Info | DEBUG - EMA:4455,97/4456,98 | Vol:0,45 | Regime:Range | Trend:Sell | Trades:1
+08/01/2026 01:30:00.000 | Info | Range etroit - pas de trade
+08/01/2026 03:10:00.000 | Info | DEBUG - EMA:4442,05/4448,38 | Vol:0,44 | Regime:Range | Trend:Sell | Trades:1
+08/01/2026 04:50:00.000 | Info | DEBUG - EMA:4436,12/4442,09 | Vol:0,21 | Regime:Range | Trend:Sell | Trades:1
+08/01/2026 04:50:00.000 | Info | Range avec momentum - RSI: 29,162433836386086
+08/01/2026 04:50:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+08/01/2026 05:34:00.000 | Info | PERTE - Pertes consecutives: 1
+08/01/2026 05:34:00.000 | Info | Arret drawdown: 27,45% > 2%
+08/01/2026 06:30:00.000 | Info | DEBUG - EMA:4423,79/4430,84 | Vol:0,50 | Regime:Range | Trend:Sell | Trades:1
+08/01/2026 08:10:00.000 | Info | DEBUG - EMA:4431,41/4432,14 | Vol:0,44 | Regime:Range | Trend:Sell | Trades:1
+08/01/2026 09:50:00.000 | Info | DEBUG - EMA:4430,95/4430,52 | Vol:0,27 | Regime:Range | Trend:Buy | Trades:1
+08/01/2026 11:30:00.000 | Info | DEBUG - EMA:4428,94/4429,88 | Vol:0,29 | Regime:Range | Trend:Sell | Trades:1
+08/01/2026 13:10:00.000 | Info | DEBUG - EMA:4424,17/4425,64 | Vol:0,50 | Regime:Range | Trend:Sell | Trades:1
+08/01/2026 14:50:00.000 | Info | DEBUG - EMA:4429,38/4427,28 | Vol:0,90 | Regime:Range | Trend:Buy | Trades:1
+08/01/2026 16:30:00.000 | Info | DEBUG - EMA:4451,21/4441,21 | Vol:0,42 | Regime:Range | Trend:Buy | Trades:1
+08/01/2026 18:10:00.000 | Info | DEBUG - EMA:4459,84/4453,44 | Vol:0,34 | Regime:Range | Trend:Buy | Trades:1
+08/01/2026 19:50:00.000 | Info | DEBUG - EMA:4450,46/4451,60 | Vol:0,22 | Regime:Range | Trend:Sell | Trades:1
+08/01/2026 21:30:00.000 | Info | DEBUG - EMA:4474,21/4463,96 | Vol:0,27 | Regime:Range | Trend:Buy | Trades:1
+09/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=101,45000000000002
+09/01/2026 00:12:00.000 | Info | DEBUG - EMA:4475,45/4471,40 | Vol:0,20 | Regime:Range | Trend:Buy | Trades:0
+09/01/2026 00:15:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+09/01/2026 00:15:00.000 | Info | Tentative trade: BUY 1 lots | SL:4469,644285714286 TP:4475,931428571428
+09/01/2026 00:15:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4470, TP: 4476)
+09/01/2026 00:15:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4470, TP: 4476) SUCCEEDED, Position PID7
+09/01/2026 00:15:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4471,74 | Regime:Range Trend:Buy
+09/01/2026 01:52:00.000 | Info | DEBUG - EMA:4461,35/4465,41 | Vol:0,36 | Regime:Range | Trend:Sell | Trades:1
+09/01/2026 01:52:00.000 | Info | Range avec momentum - RSI: 71,31279708422358
+09/01/2026 01:52:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+09/01/2026 03:32:00.000 | Info | DEBUG - EMA:4465,43/4467,03 | Vol:0,41 | Regime:Range | Trend:Sell | Trades:1
+09/01/2026 05:12:00.000 | Info | DEBUG - EMA:4463,79/4464,96 | Vol:0,22 | Regime:Range | Trend:Sell | Trades:1
+09/01/2026 05:12:00.000 | Info | Range etroit - pas de trade
+09/01/2026 06:52:00.000 | Info | DEBUG - EMA:4472,28/4468,12 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:1
+09/01/2026 08:32:00.000 | Info | DEBUG - EMA:4472,92/4470,96 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:1
+09/01/2026 08:32:00.000 | Info | Range etroit - pas de trade
+09/01/2026 09:22:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+09/01/2026 10:12:00.000 | Info | DEBUG - EMA:4472,48/4471,56 | Vol:0,24 | Regime:Range | Trend:Buy | Trades:1
+09/01/2026 11:52:00.000 | Info | DEBUG - EMA:4471,25/4471,34 | Vol:0,24 | Regime:Range | Trend:Sell | Trades:1
+09/01/2026 11:52:00.000 | Info | Range etroit - pas de trade
+09/01/2026 13:32:00.000 | Info | DEBUG - EMA:4470,08/4470,47 | Vol:0,90 | Regime:Range | Trend:Sell | Trades:1
+09/01/2026 15:12:00.000 | Info | DEBUG - EMA:4491,82/4482,91 | Vol:0,72 | Regime:Range | Trend:Buy | Trades:1
+09/01/2026 15:12:00.000 | Info | Range etroit - pas de trade
+09/01/2026 15:43:00.000 | Info | GAIN - Pertes consecutives reset
+09/01/2026 16:12:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+09/01/2026 16:12:00.000 | Info | Tentative trade: BUY 1 lots | SL:4496,8271428571425 TP:4512,585714285715
+09/01/2026 16:12:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4497, TP: 4513)
+09/01/2026 16:12:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4497, TP: 4513) SUCCEEDED, Position PID8
+09/01/2026 16:12:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4502,08 | Regime:Range Trend:Buy
+09/01/2026 16:52:00.000 | Info | DEBUG - EMA:4505,10/4497,76 | Vol:0,42 | Regime:Range | Trend:Buy | Trades:2
+09/01/2026 18:32:00.000 | Info | DEBUG - EMA:4493,94/4497,55 | Vol:0,45 | Regime:Range | Trend:Sell | Trades:2
+09/01/2026 18:32:00.000 | Info | Range etroit - pas de trade
+09/01/2026 20:12:00.000 | Info | DEBUG - EMA:4499,93/4498,60 | Vol:0,28 | Regime:Range | Trend:Buy | Trades:2
+09/01/2026 20:12:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+09/01/2026 21:52:00.000 | Info | DEBUG - EMA:4508,12/4504,17 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:2
+09/01/2026 21:52:00.000 | Info | Range etroit - pas de trade
+10/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=146,76
+11/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=146,76
+12/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=172,01
+12/01/2026 00:06:00.000 | Info | GAIN - Pertes consecutives reset
+12/01/2026 00:06:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+12/01/2026 00:06:00.000 | Info | Tentative trade: BUY 1 lots | SL:4542,900000000001 TP:4556,25
+12/01/2026 00:06:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4543, TP: 4556)
+12/01/2026 00:06:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4543, TP: 4556) SUCCEEDED, Position PID9
+12/01/2026 00:06:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4547,35 | Regime:Range Trend:Buy
+12/01/2026 00:36:00.000 | Info | DEBUG - EMA:4555,93/4530,84 | Vol:0,75 | Regime:Range | Trend:Buy | Trades:1
+12/01/2026 00:36:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+12/01/2026 00:45:00.000 | Info | GAIN - Pertes consecutives reset
+12/01/2026 00:50:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+12/01/2026 00:50:00.000 | Info | Tentative trade: BUY 1 lots | SL:4588,162857142857 TP:4610,204285714286
+12/01/2026 00:50:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4588, TP: 4610)
+12/01/2026 00:50:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4588, TP: 4610) SUCCEEDED, Position PID10
+12/01/2026 00:50:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4595,51 | Regime:Range Trend:Buy
+12/01/2026 02:16:00.000 | Info | DEBUG - EMA:4572,25/4560,56 | Vol:0,66 | Regime:Range | Trend:Buy | Trades:2
+12/01/2026 02:16:00.000 | Info | Range etroit - pas de trade
+12/01/2026 03:56:00.000 | Info | DEBUG - EMA:4574,61/4569,65 | Vol:0,41 | Regime:Range | Trend:Buy | Trades:2
+12/01/2026 05:36:00.000 | Info | DEBUG - EMA:4571,87/4569,91 | Vol:0,40 | Regime:Range | Trend:Buy | Trades:2
+12/01/2026 05:36:00.000 | Info | Range etroit - pas de trade
+12/01/2026 07:16:00.000 | Info | DEBUG - EMA:4578,24/4574,56 | Vol:0,37 | Regime:Range | Trend:Buy | Trades:2
+12/01/2026 07:16:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+12/01/2026 08:56:00.000 | Info | DEBUG - EMA:4588,38/4581,92 | Vol:0,43 | Regime:Range | Trend:Buy | Trades:2
+12/01/2026 08:56:00.000 | Info | Range avec momentum - RSI: 66,49171928921452
+12/01/2026 08:56:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+12/01/2026 10:36:00.000 | Info | DEBUG - EMA:4590,95/4588,64 | Vol:0,35 | Regime:Range | Trend:Buy | Trades:2
+12/01/2026 11:26:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+12/01/2026 12:16:00.000 | Info | DEBUG - EMA:4585,49/4588,10 | Vol:0,41 | Regime:Range | Trend:Sell | Trades:2
+12/01/2026 12:16:00.000 | Info | Range etroit - pas de trade
+12/01/2026 13:06:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+12/01/2026 13:56:00.000 | Info | DEBUG - EMA:4608,39/4596,40 | Vol:0,46 | Regime:Range | Trend:Buy | Trades:2
+12/01/2026 13:56:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+12/01/2026 15:36:00.000 | Info | DEBUG - EMA:4614,13/4603,99 | Vol:0,49 | Regime:Range | Trend:Buy | Trades:2
+12/01/2026 15:36:00.000 | Info | Range avec momentum - RSI: 71,2495358716935
+12/01/2026 15:36:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+12/01/2026 17:16:00.000 | Info | DEBUG - EMA:4617,09/4613,66 | Vol:0,37 | Regime:Range | Trend:Buy | Trades:2
+12/01/2026 18:56:00.000 | Info | DEBUG - EMA:4608,62/4611,79 | Vol:0,39 | Regime:Range | Trend:Sell | Trades:2
+12/01/2026 18:56:00.000 | Info | Range etroit - pas de trade
+12/01/2026 20:36:00.000 | Info | DEBUG - EMA:4605,27/4609,71 | Vol:0,29 | Regime:Range | Trend:Sell | Trades:2
+12/01/2026 23:18:00.000 | Info | DEBUG - EMA:4591,55/4599,15 | Vol:0,77 | Regime:Range | Trend:Sell | Trades:2
+12/01/2026 23:18:00.000 | Info | Range etroit - pas de trade
+13/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=221,60999999999996
+13/01/2026 00:58:00.000 | Info | DEBUG - EMA:4589,90/4593,52 | Vol:0,30 | Regime:Range | Trend:Sell | Trades:0
+13/01/2026 02:38:00.000 | Info | DEBUG - EMA:4585,62/4588,26 | Vol:0,34 | Regime:Range | Trend:Sell | Trades:0
+13/01/2026 02:38:00.000 | Info | Range etroit - pas de trade
+13/01/2026 04:18:00.000 | Info | DEBUG - EMA:4595,63/4592,68 | Vol:0,20 | Regime:Range | Trend:Buy | Trades:0
+13/01/2026 05:58:00.000 | Info | DEBUG - EMA:4593,84/4594,12 | Vol:0,31 | Regime:Range | Trend:Sell | Trades:0
+13/01/2026 05:58:00.000 | Info | Range etroit - pas de trade
+13/01/2026 07:38:00.000 | Info | DEBUG - EMA:4583,36/4587,33 | Vol:0,30 | Regime:Range | Trend:Sell | Trades:0
+13/01/2026 09:18:00.000 | Info | DEBUG - EMA:4592,56/4589,12 | Vol:0,24 | Regime:Range | Trend:Buy | Trades:0
+13/01/2026 09:18:00.000 | Info | Range etroit - pas de trade
+13/01/2026 10:08:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+13/01/2026 10:58:00.000 | Info | DEBUG - EMA:4585,66/4587,16 | Vol:0,17 | Regime:Range | Trend:Sell | Trades:0
+13/01/2026 12:38:00.000 | Info | DEBUG - EMA:4583,59/4585,86 | Vol:0,24 | Regime:Range | Trend:Sell | Trades:0
+13/01/2026 12:38:00.000 | Info | Range etroit - pas de trade
+13/01/2026 14:18:00.000 | Info | DEBUG - EMA:4611,82/4599,37 | Vol:0,56 | Regime:Range | Trend:Buy | Trades:0
+13/01/2026 15:58:00.000 | Info | DEBUG - EMA:4614,92/4610,29 | Vol:0,49 | Regime:Range | Trend:Buy | Trades:0
+13/01/2026 15:58:00.000 | Info | Range etroit - pas de trade
+13/01/2026 17:38:00.000 | Info | DEBUG - EMA:4610,07/4609,92 | Vol:0,54 | Regime:Range | Trend:Buy | Trades:0
+13/01/2026 19:18:00.000 | Info | DEBUG - EMA:4594,13/4600,27 | Vol:0,66 | Regime:Range | Trend:Sell | Trades:0
+13/01/2026 19:18:00.000 | Info | Range etroit - pas de trade
+13/01/2026 20:58:00.000 | Info | DEBUG - EMA:4587,23/4593,65 | Vol:0,46 | Regime:Range | Trend:Sell | Trades:0
+13/01/2026 23:40:00.000 | Info | DEBUG - EMA:4593,76/4592,18 | Vol:0,22 | Regime:Range | Trend:Buy | Trades:0
+13/01/2026 23:40:00.000 | Info | Range etroit - pas de trade
+14/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=220,05999999999997
+14/01/2026 00:30:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+14/01/2026 01:20:00.000 | Info | DEBUG - EMA:4611,18/4602,05 | Vol:0,47 | Regime:Range | Trend:Buy | Trades:0
+14/01/2026 03:00:00.000 | Info | DEBUG - EMA:4619,95/4612,69 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:0
+14/01/2026 03:00:00.000 | Info | Range etroit - pas de trade
+14/01/2026 04:40:00.000 | Info | DEBUG - EMA:4626,99/4620,61 | Vol:0,17 | Regime:Range | Trend:Buy | Trades:0
+14/01/2026 06:20:00.000 | Info | DEBUG - EMA:4631,00/4627,80 | Vol:0,44 | Regime:Range | Trend:Buy | Trades:0
+14/01/2026 06:20:00.000 | Info | Range etroit - pas de trade
+14/01/2026 08:00:00.000 | Info | DEBUG - EMA:4634,87/4631,93 | Vol:0,21 | Regime:Range | Trend:Buy | Trades:0
+14/01/2026 08:00:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+14/01/2026 09:40:00.000 | Info | DEBUG - EMA:4634,72/4632,76 | Vol:0,28 | Regime:Range | Trend:Buy | Trades:0
+14/01/2026 09:40:00.000 | Info | Range avec momentum - RSI: 24,648995494449764
+14/01/2026 09:40:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+14/01/2026 11:20:00.000 | Info | DEBUG - EMA:4634,49/4633,23 | Vol:0,19 | Regime:Range | Trend:Buy | Trades:0
+14/01/2026 13:00:00.000 | Info | GAIN - Pertes consecutives reset
+14/01/2026 13:00:00.000 | Info | DEBUG - EMA:4635,64/4634,02 | Vol:0,34 | Regime:Range | Trend:Buy | Trades:0
+14/01/2026 13:00:00.000 | Info | Range etroit - pas de trade
+14/01/2026 13:10:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+14/01/2026 13:10:00.000 | Info | Tentative trade: BUY 1 lots | SL:4623,121428571429 TP:4643,157142857143
+14/01/2026 13:10:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4623, TP: 4643)
+14/01/2026 13:10:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4623, TP: 4643) SUCCEEDED, Position PID11
+14/01/2026 13:10:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4629,8 | Regime:Range Trend:Buy
+14/01/2026 14:40:00.000 | Info | DEBUG - EMA:4631,40/4633,04 | Vol:0,79 | Regime:Range | Trend:Sell | Trades:1
+14/01/2026 14:40:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+14/01/2026 16:20:00.000 | Info | DEBUG - EMA:4617,80/4622,57 | Vol:0,50 | Regime:Range | Trend:Sell | Trades:1
+14/01/2026 16:20:00.000 | Info | Range etroit - pas de trade
+14/01/2026 18:00:00.000 | Info | DEBUG - EMA:4611,45/4616,39 | Vol:0,42 | Regime:Range | Trend:Sell | Trades:1
+14/01/2026 19:40:00.000 | Info | DEBUG - EMA:4635,53/4627,03 | Vol:0,38 | Regime:Range | Trend:Buy | Trades:1
+14/01/2026 19:40:00.000 | Info | Range etroit - pas de trade
+14/01/2026 21:20:00.000 | Info | DEBUG - EMA:4629,97/4630,41 | Vol:0,36 | Regime:Range | Trend:Sell | Trades:1
+15/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=245,23999999999995
+15/01/2026 00:02:00.000 | Info | DEBUG - EMA:4613,21/4620,83 | Vol:0,46 | Regime:Range | Trend:Sell | Trades:0
+15/01/2026 00:02:00.000 | Info | Range etroit - pas de trade
+15/01/2026 01:42:00.000 | Info | DEBUG - EMA:4603,47/4613,11 | Vol:0,99 | Regime:Range | Trend:Sell | Trades:0
+15/01/2026 03:22:00.000 | Info | DEBUG - EMA:4598,45/4606,47 | Vol:0,55 | Regime:Range | Trend:Sell | Trades:0
+15/01/2026 03:22:00.000 | Info | Range avec momentum - RSI: 26,583658240234
+15/01/2026 03:22:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+15/01/2026 03:23:00.000 | Info | PERTE - Pertes consecutives: 1
+15/01/2026 03:23:00.000 | Info | Arret drawdown: 11,40% > 2%
+15/01/2026 05:02:00.000 | Info | DEBUG - EMA:4593,26/4597,75 | Vol:0,30 | Regime:Range | Trend:Sell | Trades:0
+15/01/2026 06:42:00.000 | Info | DEBUG - EMA:4602,51/4597,83 | Vol:0,44 | Regime:Range | Trend:Buy | Trades:0
+15/01/2026 08:22:00.000 | Info | DEBUG - EMA:4603,88/4602,63 | Vol:0,37 | Regime:Range | Trend:Buy | Trades:0
+15/01/2026 10:02:00.000 | Info | DEBUG - EMA:4608,54/4604,86 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:0
+15/01/2026 11:42:00.000 | Info | DEBUG - EMA:4619,35/4613,10 | Vol:0,27 | Regime:Range | Trend:Buy | Trades:0
+15/01/2026 13:22:00.000 | Info | DEBUG - EMA:4612,75/4614,03 | Vol:0,52 | Regime:Range | Trend:Sell | Trades:0
+15/01/2026 15:02:00.000 | Info | DEBUG - EMA:4606,37/4606,23 | Vol:0,71 | Regime:Range | Trend:Buy | Trades:0
+15/01/2026 16:42:00.000 | Info | DEBUG - EMA:4612,99/4611,16 | Vol:0,41 | Regime:Range | Trend:Buy | Trades:0
+15/01/2026 18:22:00.000 | Info | DEBUG - EMA:4616,63/4612,93 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:0
+15/01/2026 20:02:00.000 | Info | DEBUG - EMA:4616,47/4615,72 | Vol:0,23 | Regime:Range | Trend:Buy | Trades:0
+15/01/2026 21:42:00.000 | Info | DEBUG - EMA:4612,45/4612,07 | Vol:0,14 | Regime:Range | Trend:Buy | Trades:0
+16/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=217,33999999999995
+16/01/2026 00:24:00.000 | Info | DEBUG - EMA:4608,67/4610,97 | Vol:0,31 | Regime:Range | Trend:Sell | Trades:0
+16/01/2026 00:24:00.000 | Info | Range etroit - pas de trade
+16/01/2026 02:04:00.000 | Info | DEBUG - EMA:4602,93/4605,87 | Vol:0,42 | Regime:Range | Trend:Sell | Trades:0
+16/01/2026 03:44:00.000 | Info | DEBUG - EMA:4596,56/4600,38 | Vol:0,22 | Regime:Range | Trend:Sell | Trades:0
+16/01/2026 03:44:00.000 | Info | Range etroit - pas de trade
+16/01/2026 05:24:00.000 | Info | DEBUG - EMA:4598,91/4599,43 | Vol:0,23 | Regime:Range | Trend:Sell | Trades:0
+16/01/2026 05:41:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+16/01/2026 05:41:00.000 | Info | Tentative trade: BUY 1 lots | SL:4600,837142857143 TP:4611,375714285716
+16/01/2026 05:41:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4601, TP: 4611)
+16/01/2026 05:41:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4601, TP: 4611) SUCCEEDED, Position PID12
+16/01/2026 05:41:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4604,35 | Regime:Range Trend:Buy
+16/01/2026 07:04:00.000 | Info | DEBUG - EMA:4601,24/4602,13 | Vol:0,33 | Regime:Range | Trend:Sell | Trades:1
+16/01/2026 07:04:00.000 | Info | Range etroit - pas de trade
+16/01/2026 08:44:00.000 | Info | DEBUG - EMA:4606,45/4605,13 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:1
+16/01/2026 09:34:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+16/01/2026 10:24:00.000 | Info | DEBUG - EMA:4605,23/4604,35 | Vol:0,22 | Regime:Range | Trend:Buy | Trades:1
+16/01/2026 10:24:00.000 | Info | Range avec momentum - RSI: 75,10030192683371
+16/01/2026 10:24:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+16/01/2026 12:04:00.000 | Info | DEBUG - EMA:4611,43/4607,59 | Vol:0,23 | Regime:Range | Trend:Buy | Trades:1
+16/01/2026 13:44:00.000 | Info | DEBUG - EMA:4595,66/4602,16 | Vol:0,61 | Regime:Range | Trend:Sell | Trades:1
+16/01/2026 13:44:00.000 | Info | Range etroit - pas de trade
+16/01/2026 15:24:00.000 | Info | DEBUG - EMA:4609,61/4605,85 | Vol:1,02 | Regime:Range | Trend:Buy | Trades:1
+16/01/2026 15:32:00.000 | Info | PERTE - Pertes consecutives: 1
+16/01/2026 17:04:00.000 | Info | DEBUG - EMA:4588,66/4591,36 | Vol:0,63 | Regime:Range | Trend:Sell | Trades:1
+16/01/2026 17:04:00.000 | Info | Range etroit - pas de trade
+16/01/2026 17:21:00.000 | Info | Arret drawdown: 20,18% > 2%
+16/01/2026 18:44:00.000 | Info | DEBUG - EMA:4589,20/4588,49 | Vol:0,38 | Regime:Range | Trend:Buy | Trades:1
+16/01/2026 20:24:00.000 | Info | DEBUG - EMA:4590,52/4588,79 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:1
+17/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=173,46999999999994
+18/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=173,46999999999994
+19/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=173,46999999999994
+19/01/2026 00:07:00.000 | Info | DEBUG - EMA:4613,85/4595,82 | Vol:1,63 | Regime:Range | Trend:Buy | Trades:0
+19/01/2026 00:14:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+19/01/2026 00:14:00.000 | Info | Tentative trade: BUY 1 lots | SL:4660,767142857143 TP:4677,425714285713
+19/01/2026 00:14:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4661, TP: 4677)
+19/01/2026 00:14:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4661, TP: 4677) SUCCEEDED, Position PID13
+19/01/2026 00:14:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4666,32 | Regime:Range Trend:Buy
+19/01/2026 01:47:00.000 | Info | DEBUG - EMA:4663,22/4641,39 | Vol:0,70 | Regime:Range | Trend:Buy | Trades:1
+19/01/2026 01:47:00.000 | Info | Range etroit - pas de trade
+19/01/2026 03:27:00.000 | Info | DEBUG - EMA:4664,52/4654,83 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:1
+19/01/2026 05:07:00.000 | Info | DEBUG - EMA:4664,27/4659,91 | Vol:0,32 | Regime:Range | Trend:Buy | Trades:1
+19/01/2026 05:07:00.000 | Info | Range avec momentum - RSI: 72,79790233061466
+19/01/2026 05:07:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+19/01/2026 06:47:00.000 | Info | DEBUG - EMA:4671,68/4666,67 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:1
+19/01/2026 08:27:00.000 | Info | DEBUG - EMA:4668,71/4668,14 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:1
+19/01/2026 08:27:00.000 | Info | Range etroit - pas de trade
+19/01/2026 09:17:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+19/01/2026 10:07:00.000 | Info | DEBUG - EMA:4668,42/4668,20 | Vol:0,17 | Regime:Range | Trend:Buy | Trades:1
+19/01/2026 11:47:00.000 | Info | DEBUG - EMA:4664,46/4666,14 | Vol:0,28 | Regime:Range | Trend:Sell | Trades:1
+19/01/2026 11:47:00.000 | Info | Range etroit - pas de trade
+19/01/2026 13:27:00.000 | Info | DEBUG - EMA:4670,22/4668,19 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:1
+19/01/2026 15:07:00.000 | Info | DEBUG - EMA:4667,43/4667,55 | Vol:0,33 | Regime:Range | Trend:Sell | Trades:1
+19/01/2026 15:07:00.000 | Info | Range etroit - pas de trade
+19/01/2026 16:47:00.000 | Info | DEBUG - EMA:4671,99/4669,80 | Vol:0,18 | Regime:Range | Trend:Buy | Trades:1
+19/01/2026 18:27:00.000 | Info | DEBUG - EMA:4675,84/4672,72 | Vol:0,17 | Regime:Range | Trend:Buy | Trades:1
+19/01/2026 18:27:00.000 | Info | Range etroit - pas de trade
+19/01/2026 19:17:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+19/01/2026 23:37:00.000 | Info | DEBUG - EMA:4669,74/4672,07 | Vol:0,23 | Regime:Range | Trend:Sell | Trades:1
+20/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=172,91999999999996
+20/01/2026 00:27:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+20/01/2026 01:17:00.000 | Info | DEBUG - EMA:4666,81/4668,01 | Vol:0,46 | Regime:Range | Trend:Sell | Trades:0
+20/01/2026 01:17:00.000 | Info | Range etroit - pas de trade
+20/01/2026 02:57:00.000 | Info | DEBUG - EMA:4670,47/4669,76 | Vol:0,28 | Regime:Range | Trend:Buy | Trades:0
+20/01/2026 03:47:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+20/01/2026 04:37:00.000 | Info | DEBUG - EMA:4682,55/4675,61 | Vol:0,35 | Regime:Range | Trend:Buy | Trades:0
+20/01/2026 04:37:00.000 | Info | Range avec momentum - RSI: 82,85334518446051
+20/01/2026 04:37:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+20/01/2026 05:56:00.000 | Info | GAIN - Pertes consecutives reset
+20/01/2026 05:56:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+20/01/2026 05:56:00.000 | Info | Tentative trade: BUY 1 lots | SL:4709,928571428572 TP:4720,102857142856
+20/01/2026 05:56:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4710, TP: 4720)
+20/01/2026 05:56:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4710, TP: 4720) SUCCEEDED, Position PID14
+20/01/2026 05:56:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4713,32 | Regime:Range Trend:Buy
+20/01/2026 06:17:00.000 | Info | DEBUG - EMA:4708,47/4693,50 | Vol:0,45 | Regime:Range | Trend:Buy | Trades:1
+20/01/2026 07:57:00.000 | Info | DEBUG - EMA:4717,73/4707,64 | Vol:0,28 | Regime:Range | Trend:Buy | Trades:1
+20/01/2026 07:57:00.000 | Info | Range etroit - pas de trade
+20/01/2026 09:37:00.000 | Info | DEBUG - EMA:4728,65/4719,29 | Vol:0,39 | Regime:Range | Trend:Buy | Trades:1
+20/01/2026 11:17:00.000 | Info | DEBUG - EMA:4727,13/4725,37 | Vol:0,34 | Regime:Range | Trend:Buy | Trades:1
+20/01/2026 11:17:00.000 | Info | Range etroit - pas de trade
+20/01/2026 12:57:00.000 | Info | DEBUG - EMA:4728,11/4727,56 | Vol:0,20 | Regime:Range | Trend:Buy | Trades:1
+20/01/2026 14:37:00.000 | Info | DEBUG - EMA:4737,15/4731,01 | Vol:1,02 | Regime:Range | Trend:Buy | Trades:1
+20/01/2026 14:37:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,02 > 0,8
+20/01/2026 16:17:00.000 | Info | DEBUG - EMA:4736,80/4734,52 | Vol:0,54 | Regime:Range | Trend:Buy | Trades:1
+20/01/2026 17:57:00.000 | Info | DEBUG - EMA:4754,14/4745,18 | Vol:0,44 | Regime:Range | Trend:Buy | Trades:1
+20/01/2026 17:57:00.000 | Info | Range etroit - pas de trade
+20/01/2026 17:58:00.000 | Info | GAIN - Pertes consecutives reset
+20/01/2026 17:58:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+20/01/2026 17:58:00.000 | Info | Tentative trade: BUY 1 lots | SL:4757,608571428572 TP:4769,582857142857
+20/01/2026 17:58:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4758, TP: 4770)
+20/01/2026 17:58:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4758, TP: 4770) SUCCEEDED, Position PID15
+20/01/2026 17:58:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4761,6 | Regime:Range Trend:Buy
+20/01/2026 19:37:00.000 | Info | DEBUG - EMA:4760,20/4754,84 | Vol:0,37 | Regime:Range | Trend:Buy | Trades:2
+20/01/2026 21:17:00.000 | Info | DEBUG - EMA:4757,18/4756,06 | Vol:0,16 | Regime:Range | Trend:Buy | Trades:2
+20/01/2026 21:17:00.000 | Info | Range avec momentum - RSI: 66,79848909228255
+20/01/2026 21:17:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+20/01/2026 23:59:00.000 | Info | DEBUG - EMA:4768,38/4761,32 | Vol:0,50 | Regime:Range | Trend:Buy | Trades:2
+20/01/2026 23:59:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+21/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=267,36999999999995
+21/01/2026 01:15:00.000 | Info | GAIN - Pertes consecutives reset
+21/01/2026 01:15:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+21/01/2026 01:15:00.000 | Info | Tentative trade: BUY 1 lots | SL:4800,670000000001 TP:4822,089999999999
+21/01/2026 01:15:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4801, TP: 4822)
+21/01/2026 01:15:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4801, TP: 4822) SUCCEEDED, Position PID16
+21/01/2026 01:15:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4807,81 | Regime:Range Trend:Buy
+21/01/2026 01:39:00.000 | Info | DEBUG - EMA:4808,20/4783,59 | Vol:1,04 | Regime:Range | Trend:Buy | Trades:1
+21/01/2026 01:39:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,04 > 0,8
+21/01/2026 03:19:00.000 | Info | DEBUG - EMA:4835,31/4814,83 | Vol:0,86 | Regime:Range | Trend:Buy | Trades:1
+21/01/2026 04:36:00.000 | Info | GAIN - Pertes consecutives reset
+21/01/2026 04:36:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+21/01/2026 04:36:00.000 | Info | Tentative trade: BUY 1 lots | SL:4853,192857142858 TP:4866,294285714285
+21/01/2026 04:36:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4853, TP: 4866)
+21/01/2026 04:36:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4853, TP: 4866) SUCCEEDED, Position PID17
+21/01/2026 04:36:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4857,56 | Regime:Range Trend:Buy
+21/01/2026 04:59:00.000 | Info | DEBUG - EMA:4857,77/4837,64 | Vol:0,45 | Regime:Range | Trend:Buy | Trades:2
+21/01/2026 04:59:00.000 | Info | Range etroit - pas de trade
+21/01/2026 06:39:00.000 | Info | DEBUG - EMA:4875,78/4860,10 | Vol:0,65 | Regime:Range | Trend:Buy | Trades:2
+21/01/2026 08:19:00.000 | Info | DEBUG - EMA:4855,91/4854,82 | Vol:0,43 | Regime:Range | Trend:Buy | Trades:2
+21/01/2026 08:19:00.000 | Info | Range avec momentum - RSI: 73,33446713716182
+21/01/2026 08:19:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+21/01/2026 09:59:00.000 | Info | DEBUG - EMA:4863,68/4860,13 | Vol:0,35 | Regime:Range | Trend:Buy | Trades:2
+21/01/2026 09:59:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+21/01/2026 11:39:00.000 | Info | DEBUG - EMA:4865,43/4863,02 | Vol:0,33 | Regime:Range | Trend:Buy | Trades:2
+21/01/2026 11:39:00.000 | Info | Range etroit - pas de trade
+21/01/2026 13:19:00.000 | Info | DEBUG - EMA:4865,30/4863,59 | Vol:0,54 | Regime:Range | Trend:Buy | Trades:2
+21/01/2026 14:59:00.000 | Info | DEBUG - EMA:4858,81/4862,65 | Vol:1,02 | Regime:Range | Trend:Sell | Trades:2
+21/01/2026 14:59:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,02 > 0,8
+21/01/2026 16:39:00.000 | Info | DEBUG - EMA:4843,36/4850,52 | Vol:0,70 | Regime:Range | Trend:Sell | Trades:2
+21/01/2026 17:32:00.000 | Info | PERTE - Pertes consecutives: 1
+21/01/2026 17:32:00.000 | Info | Arret drawdown: 12,40% > 2%
+21/01/2026 18:19:00.000 | Info | DEBUG - EMA:4823,23/4832,97 | Vol:0,59 | Regime:Range | Trend:Sell | Trades:2
+21/01/2026 19:59:00.000 | Info | DEBUG - EMA:4795,81/4821,90 | Vol:1,66 | Regime:Range | Trend:Sell | Trades:2
+21/01/2026 21:39:00.000 | Info | DEBUG - EMA:4827,35/4819,05 | Vol:0,37 | Regime:Range | Trend:Buy | Trades:2
+22/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=297,06999999999994
+22/01/2026 00:21:00.000 | Info | DEBUG - EMA:4791,49/4806,37 | Vol:0,46 | Regime:Range | Trend:Sell | Trades:0
+22/01/2026 02:01:00.000 | Info | DEBUG - EMA:4798,52/4799,21 | Vol:0,44 | Regime:Range | Trend:Sell | Trades:0
+22/01/2026 02:01:00.000 | Info | Range etroit - pas de trade
+22/01/2026 03:41:00.000 | Info | DEBUG - EMA:4790,41/4792,72 | Vol:0,27 | Regime:Range | Trend:Sell | Trades:0
+22/01/2026 04:07:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+22/01/2026 04:07:00.000 | Info | Tentative trade: BUY 1 lots | SL:4796,168571428572 TP:4803,612857142857
+22/01/2026 04:07:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4796, TP: 4804)
+22/01/2026 04:07:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4796, TP: 4804) SUCCEEDED, Position PID18
+22/01/2026 04:07:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4798,65 | Regime:Range Trend:Buy
+22/01/2026 05:21:00.000 | Info | DEBUG - EMA:4797,34/4795,36 | Vol:0,28 | Regime:Range | Trend:Buy | Trades:1
+22/01/2026 05:21:00.000 | Info | Range etroit - pas de trade
+22/01/2026 07:01:00.000 | Info | DEBUG - EMA:4823,01/4810,30 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:1
+22/01/2026 08:41:00.000 | Info | DEBUG - EMA:4828,06/4823,19 | Vol:0,40 | Regime:Range | Trend:Buy | Trades:1
+22/01/2026 08:41:00.000 | Info | Range etroit - pas de trade
+22/01/2026 10:21:00.000 | Info | DEBUG - EMA:4823,63/4824,55 | Vol:0,30 | Regime:Range | Trend:Sell | Trades:1
+22/01/2026 12:01:00.000 | Info | DEBUG - EMA:4830,48/4827,62 | Vol:0,37 | Regime:Range | Trend:Buy | Trades:1
+22/01/2026 12:01:00.000 | Info | Range avec momentum - RSI: 34,075355000156904
+22/01/2026 12:01:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+22/01/2026 13:41:00.000 | Info | DEBUG - EMA:4825,30/4826,78 | Vol:0,59 | Regime:Range | Trend:Sell | Trades:1
+22/01/2026 14:31:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+22/01/2026 14:34:00.000 | Info | GAIN - Pertes consecutives reset
+22/01/2026 14:34:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+22/01/2026 14:34:00.000 | Info | Tentative trade: BUY 1 lots | SL:4841,807142857143 TP:4858,285714285715
+22/01/2026 14:34:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4842, TP: 4858)
+22/01/2026 14:34:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4842, TP: 4858) SUCCEEDED, Position PID19
+22/01/2026 14:34:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4847,3 | Regime:Range Trend:Buy
+22/01/2026 15:21:00.000 | Info | DEBUG - EMA:4837,26/4830,92 | Vol:0,59 | Regime:Range | Trend:Buy | Trades:2
+22/01/2026 15:21:00.000 | Info | Range etroit - pas de trade
+22/01/2026 16:11:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+22/01/2026 17:01:00.000 | Info | DEBUG - EMA:4876,89/4857,76 | Vol:0,52 | Regime:Range | Trend:Buy | Trades:2
+22/01/2026 17:35:00.000 | Info | GAIN - Pertes consecutives reset
+22/01/2026 17:51:00.000 | Info | Limite trades/jour: 2
+22/01/2026 18:41:00.000 | Info | DEBUG - EMA:4908,27/4886,01 | Vol:0,40 | Regime:Range | Trend:Buy | Trades:2
+22/01/2026 18:41:00.000 | Info | Range etroit - pas de trade
+22/01/2026 20:21:00.000 | Info | DEBUG - EMA:4919,64/4906,29 | Vol:0,27 | Regime:Range | Trend:Buy | Trades:2
+22/01/2026 20:21:00.000 | Info | Limite trades/jour: 2
+22/01/2026 23:03:00.000 | Info | DEBUG - EMA:4933,59/4920,34 | Vol:0,49 | Regime:Range | Trend:Buy | Trades:2
+22/01/2026 23:03:00.000 | Info | Range avec momentum - RSI: 70,94220343021945
+22/01/2026 23:03:00.000 | Info | Limite trades/jour: 2
+22/01/2026 23:53:00.000 | Info | Limite trades/jour: 2
+23/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=380,24999999999994
+23/01/2026 00:01:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+23/01/2026 00:01:00.000 | Info | Tentative trade: BUY 1 lots | SL:4951,434285714286 TP:4971,971428571428
+23/01/2026 00:01:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4951, TP: 4972)
+23/01/2026 00:01:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4951, TP: 4972) SUCCEEDED, Position PID20
+23/01/2026 00:01:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4958,28 | Regime:Range Trend:Buy
+23/01/2026 00:43:00.000 | Info | DEBUG - EMA:4951,81/4939,37 | Vol:0,55 | Regime:Range | Trend:Buy | Trades:1
+23/01/2026 02:23:00.000 | Info | DEBUG - EMA:4952,13/4947,42 | Vol:0,41 | Regime:Range | Trend:Buy | Trades:1
+23/01/2026 02:23:00.000 | Info | Range etroit - pas de trade
+23/01/2026 04:03:00.000 | Info | DEBUG - EMA:4951,59/4950,64 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:1
+23/01/2026 05:43:00.000 | Info | DEBUG - EMA:4957,73/4954,28 | Vol:0,27 | Regime:Range | Trend:Buy | Trades:1
+23/01/2026 05:43:00.000 | Info | Range avec momentum - RSI: 66,87268811184853
+23/01/2026 05:43:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+23/01/2026 07:23:00.000 | Info | DEBUG - EMA:4955,64/4955,35 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:1
+23/01/2026 08:28:00.000 | Info | PERTE - Pertes consecutives: 1
+23/01/2026 08:53:00.000 | Info | Arret drawdown: 11,76% > 2%
+23/01/2026 09:03:00.000 | Info | DEBUG - EMA:4922,07/4939,82 | Vol:0,75 | Regime:Range | Trend:Sell | Trades:1
+23/01/2026 10:43:00.000 | Info | DEBUG - EMA:4924,35/4927,34 | Vol:0,32 | Regime:Range | Trend:Sell | Trades:1
+23/01/2026 12:23:00.000 | Info | DEBUG - EMA:4929,00/4926,43 | Vol:0,33 | Regime:Range | Trend:Buy | Trades:1
+23/01/2026 14:03:00.000 | Info | DEBUG - EMA:4935,94/4932,69 | Vol:0,55 | Regime:Range | Trend:Buy | Trades:1
+23/01/2026 15:43:00.000 | Info | DEBUG - EMA:4950,07/4942,61 | Vol:0,52 | Regime:Range | Trend:Buy | Trades:1
+23/01/2026 17:23:00.000 | Info | DEBUG - EMA:4981,96/4965,21 | Vol:0,35 | Regime:Range | Trend:Buy | Trades:1
+23/01/2026 19:03:00.000 | Info | DEBUG - EMA:4971,51/4971,40 | Vol:0,49 | Regime:Range | Trend:Buy | Trades:1
+23/01/2026 20:43:00.000 | Info | DEBUG - EMA:4980,41/4976,65 | Vol:0,45 | Regime:Range | Trend:Buy | Trades:1
+24/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=335,5299999999999
+25/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=335,5299999999999
+25/01/2026 23:27:00.000 | Info | DEBUG - EMA:5009,00/4989,69 | Vol:0,87 | Regime:Range | Trend:Buy | Trades:0
+26/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=335,5299999999999
+26/01/2026 00:00:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+26/01/2026 00:00:00.000 | Info | Tentative trade: BUY 1 lots | SL:5035,552857142857 TP:5048,504285714286
+26/01/2026 00:00:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5036, TP: 5049)
+26/01/2026 00:00:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5036, TP: 5049) SUCCEEDED, Position PID21
+26/01/2026 00:00:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5039,87 | Regime:Range Trend:Buy
+26/01/2026 01:07:00.000 | Info | DEBUG - EMA:5042,58/5021,58 | Vol:0,93 | Regime:Range | Trend:Buy | Trades:1
+26/01/2026 02:31:00.000 | Info | GAIN - Pertes consecutives reset
+26/01/2026 02:31:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+26/01/2026 02:31:00.000 | Info | Tentative trade: BUY 1 lots | SL:5084,564285714286 TP:5103,93142857143
+26/01/2026 02:31:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5085, TP: 5104)
+26/01/2026 02:31:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5085, TP: 5104) SUCCEEDED, Position PID22
+26/01/2026 02:31:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5091,02 | Regime:Range Trend:Buy
+26/01/2026 02:47:00.000 | Info | DEBUG - EMA:5082,16/5057,35 | Vol:0,64 | Regime:Range | Trend:Buy | Trades:2
+26/01/2026 02:47:00.000 | Info | Range etroit - pas de trade
+26/01/2026 04:27:00.000 | Info | DEBUG - EMA:5075,39/5070,13 | Vol:0,31 | Regime:Range | Trend:Buy | Trades:2
+26/01/2026 06:07:00.000 | Info | DEBUG - EMA:5069,88/5068,28 | Vol:0,62 | Regime:Range | Trend:Buy | Trades:2
+26/01/2026 06:07:00.000 | Info | Range etroit - pas de trade
+26/01/2026 07:47:00.000 | Info | DEBUG - EMA:5089,79/5080,48 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:2
+26/01/2026 09:27:00.000 | Info | DEBUG - EMA:5090,54/5087,46 | Vol:0,40 | Regime:Range | Trend:Buy | Trades:2
+26/01/2026 09:27:00.000 | Info | Range etroit - pas de trade
+26/01/2026 11:07:00.000 | Info | DEBUG - EMA:5090,89/5088,94 | Vol:0,24 | Regime:Range | Trend:Buy | Trades:2
+26/01/2026 12:47:00.000 | Info | DEBUG - EMA:5088,05/5088,82 | Vol:0,44 | Regime:Range | Trend:Sell | Trades:2
+26/01/2026 12:47:00.000 | Info | Range etroit - pas de trade
+26/01/2026 14:27:00.000 | Info | DEBUG - EMA:5071,96/5078,15 | Vol:0,52 | Regime:Range | Trend:Sell | Trades:2
+26/01/2026 14:27:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+26/01/2026 16:07:00.000 | Info | DEBUG - EMA:5090,14/5085,00 | Vol:0,63 | Regime:Range | Trend:Buy | Trades:2
+26/01/2026 16:07:00.000 | Info | Range avec momentum - RSI: 67,30071642530399
+26/01/2026 16:07:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+26/01/2026 17:47:00.000 | Info | DEBUG - EMA:5092,47/5088,24 | Vol:0,53 | Regime:Range | Trend:Buy | Trades:2
+26/01/2026 19:04:00.000 | Info | PERTE - Pertes consecutives: 1
+26/01/2026 19:27:00.000 | Info | DEBUG - EMA:5054,43/5075,43 | Vol:1,35 | Regime:Range | Trend:Sell | Trades:2
+26/01/2026 19:27:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,35 > 0,8
+26/01/2026 21:07:00.000 | Info | DEBUG - EMA:5050,87/5056,49 | Vol:0,68 | Regime:Range | Trend:Sell | Trades:2
+26/01/2026 23:17:00.000 | Info | Arret drawdown: 11,91% > 2%
+26/01/2026 23:49:00.000 | Info | DEBUG - EMA:5044,62/5042,66 | Vol:0,51 | Regime:Range | Trend:Buy | Trades:2
+27/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=333,35999999999996
+27/01/2026 00:00:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+27/01/2026 00:00:00.000 | Info | Tentative trade: BUY 1 lots | SL:5038,575714285715 TP:5053,528571428572
+27/01/2026 00:00:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5039, TP: 5054)
+27/01/2026 00:00:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5039, TP: 5054) SUCCEEDED, Position PID23
+27/01/2026 00:00:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5043,56 | Regime:Range Trend:Buy
+27/01/2026 00:39:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+27/01/2026 01:29:00.000 | Info | DEBUG - EMA:5052,83/5045,68 | Vol:0,82 | Regime:Range | Trend:Buy | Trades:1
+27/01/2026 03:09:00.000 | Info | DEBUG - EMA:5069,63/5059,72 | Vol:0,51 | Regime:Range | Trend:Buy | Trades:1
+27/01/2026 03:09:00.000 | Info | Range etroit - pas de trade
+27/01/2026 04:49:00.000 | Info | DEBUG - EMA:5069,89/5066,98 | Vol:0,49 | Regime:Range | Trend:Buy | Trades:1
+27/01/2026 04:49:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+27/01/2026 06:29:00.000 | Info | DEBUG - EMA:5080,31/5072,35 | Vol:0,40 | Regime:Range | Trend:Buy | Trades:1
+27/01/2026 06:29:00.000 | Info | Range etroit - pas de trade
+27/01/2026 07:10:00.000 | Info | GAIN - Pertes consecutives reset
+27/01/2026 07:35:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+27/01/2026 07:35:00.000 | Info | Tentative trade: BUY 1 lots | SL:5089,825714285714 TP:5109,458571428572
+27/01/2026 07:35:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5090, TP: 5109)
+27/01/2026 07:35:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5090, TP: 5109) SUCCEEDED, Position PID24
+27/01/2026 07:35:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5096,37 | Regime:Range Trend:Buy
+27/01/2026 08:09:00.000 | Info | DEBUG - EMA:5088,34/5082,72 | Vol:0,49 | Regime:Range | Trend:Buy | Trades:2
+27/01/2026 08:09:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+27/01/2026 09:49:00.000 | Info | DEBUG - EMA:5086,68/5083,88 | Vol:0,41 | Regime:Range | Trend:Buy | Trades:2
+27/01/2026 09:49:00.000 | Info | Range etroit - pas de trade
+27/01/2026 11:29:00.000 | Info | DEBUG - EMA:5087,07/5086,63 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:2
+27/01/2026 13:09:00.000 | Info | DEBUG - EMA:5085,08/5084,38 | Vol:0,57 | Regime:Range | Trend:Buy | Trades:2
+27/01/2026 13:09:00.000 | Info | Range etroit - pas de trade
+27/01/2026 14:49:00.000 | Info | DEBUG - EMA:5070,31/5076,68 | Vol:1,00 | Regime:Range | Trend:Sell | Trades:2
+27/01/2026 15:39:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+27/01/2026 16:29:00.000 | Info | DEBUG - EMA:5089,99/5080,30 | Vol:0,55 | Regime:Range | Trend:Buy | Trades:2
+27/01/2026 16:29:00.000 | Info | Range etroit - pas de trade
+27/01/2026 18:09:00.000 | Info | DEBUG - EMA:5083,24/5083,42 | Vol:0,47 | Regime:Range | Trend:Sell | Trades:2
+27/01/2026 19:49:00.000 | Info | DEBUG - EMA:5089,63/5086,70 | Vol:0,23 | Regime:Range | Trend:Buy | Trades:2
+27/01/2026 19:49:00.000 | Info | Range etroit - pas de trade
+27/01/2026 20:21:00.000 | Info | GAIN - Pertes consecutives reset
+27/01/2026 21:29:00.000 | Info | DEBUG - EMA:5168,05/5130,23 | Vol:0,69 | Regime:Range | Trend:Buy | Trades:2
+28/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=420,1599999999999
+28/01/2026 00:02:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+28/01/2026 00:02:00.000 | Info | Tentative trade: BUY 1 lots | SL:5156,862857142857 TP:5173,804285714286
+28/01/2026 00:02:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5157, TP: 5174)
+28/01/2026 00:02:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5157, TP: 5174) SUCCEEDED, Position PID25
+28/01/2026 00:02:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5162,51 | Regime:Range Trend:Buy
+28/01/2026 00:11:00.000 | Info | DEBUG - EMA:5168,05/5156,03 | Vol:0,60 | Regime:Range | Trend:Buy | Trades:1
+28/01/2026 00:11:00.000 | Info | Range etroit - pas de trade
+28/01/2026 01:45:00.000 | Info | GAIN - Pertes consecutives reset
+28/01/2026 01:51:00.000 | Info | DEBUG - EMA:5198,31/5175,53 | Vol:0,83 | Regime:Range | Trend:Buy | Trades:1
+28/01/2026 01:54:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+28/01/2026 01:54:00.000 | Info | Tentative trade: BUY 1 lots | SL:5213,311428571429 TP:5237,547142857143
+28/01/2026 01:54:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5213, TP: 5238)
+28/01/2026 01:54:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5213, TP: 5238) SUCCEEDED, Position PID26
+28/01/2026 01:54:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5221,39 | Regime:Range Trend:Buy
+28/01/2026 03:31:00.000 | Info | DEBUG - EMA:5235,45/5209,23 | Vol:0,53 | Regime:Range | Trend:Buy | Trades:2
+28/01/2026 03:31:00.000 | Info | Range etroit - pas de trade
+28/01/2026 05:11:00.000 | Info | DEBUG - EMA:5243,82/5228,90 | Vol:0,46 | Regime:Range | Trend:Buy | Trades:2
+28/01/2026 05:11:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+28/01/2026 06:51:00.000 | Info | DEBUG - EMA:5259,85/5248,35 | Vol:0,44 | Regime:Range | Trend:Buy | Trades:2
+28/01/2026 06:51:00.000 | Info | Range etroit - pas de trade
+28/01/2026 07:10:00.000 | Info | GAIN - Pertes consecutives reset
+28/01/2026 08:31:00.000 | Info | DEBUG - EMA:5291,26/5272,05 | Vol:0,56 | Regime:Range | Trend:Buy | Trades:2
+28/01/2026 08:31:00.000 | Info | Limite trades/jour: 2
+28/01/2026 09:21:00.000 | Info | Limite trades/jour: 2
+28/01/2026 10:11:00.000 | Info | DEBUG - EMA:5278,15/5277,82 | Vol:0,47 | Regime:Range | Trend:Buy | Trades:2
+28/01/2026 10:11:00.000 | Info | Range avec momentum - RSI: 66,01975911805232
+28/01/2026 10:11:00.000 | Info | Limite trades/jour: 2
+28/01/2026 11:01:00.000 | Info | Limite trades/jour: 2
+28/01/2026 11:51:00.000 | Info | DEBUG - EMA:5261,18/5269,41 | Vol:0,35 | Regime:Range | Trend:Sell | Trades:2
+28/01/2026 11:51:00.000 | Info | Limite trades/jour: 2
+28/01/2026 13:31:00.000 | Info | DEBUG - EMA:5277,05/5271,14 | Vol:0,63 | Regime:Range | Trend:Buy | Trades:2
+28/01/2026 13:31:00.000 | Info | Range etroit - pas de trade
+28/01/2026 15:11:00.000 | Info | DEBUG - EMA:5273,35/5270,66 | Vol:1,88 | Regime:Range | Trend:Buy | Trades:2
+28/01/2026 16:51:00.000 | Info | DEBUG - EMA:5284,94/5276,86 | Vol:0,77 | Regime:Range | Trend:Buy | Trades:2
+28/01/2026 16:51:00.000 | Info | Range etroit - pas de trade
+28/01/2026 18:31:00.000 | Info | DEBUG - EMA:5303,69/5291,71 | Vol:1,15 | Regime:Range | Trend:Buy | Trades:2
+28/01/2026 20:11:00.000 | Info | DEBUG - EMA:5314,94/5298,04 | Vol:1,09 | Regime:Range | Trend:Buy | Trades:2
+28/01/2026 20:11:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,09 > 0,8
+28/01/2026 21:51:00.000 | Info | DEBUG - EMA:5384,55/5349,19 | Vol:0,67 | Regime:Range | Trend:Buy | Trades:2
+29/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=507,62999999999994
+29/01/2026 00:33:00.000 | Info | DEBUG - EMA:5493,67/5439,55 | Vol:1,29 | Regime:Range | Trend:Buy | Trades:0
+29/01/2026 00:33:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,29 > 0,8
+29/01/2026 02:13:00.000 | Info | DEBUG - EMA:5523,76/5488,29 | Vol:1,68 | Regime:Range | Trend:Buy | Trades:0
+29/01/2026 03:53:00.000 | Info | DEBUG - EMA:5531,74/5515,13 | Vol:0,67 | Regime:Range | Trend:Buy | Trades:0
+29/01/2026 03:53:00.000 | Info | Range etroit - pas de trade
+29/01/2026 03:55:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+29/01/2026 03:55:00.000 | Info | Tentative trade: BUY 1 lots | SL:5537,282857142857 TP:5558,274285714285
+29/01/2026 03:55:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5537, TP: 5558)
+29/01/2026 03:55:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5537, TP: 5558) SUCCEEDED, Position PID27
+29/01/2026 03:55:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5544,28 | Regime:Range Trend:Buy
+29/01/2026 05:33:00.000 | Info | DEBUG - EMA:5547,51/5536,88 | Vol:1,44 | Regime:Range | Trend:Buy | Trades:1
+29/01/2026 07:13:00.000 | Info | DEBUG - EMA:5572,18/5559,61 | Vol:0,78 | Regime:Range | Trend:Buy | Trades:1
+29/01/2026 07:13:00.000 | Info | Range etroit - pas de trade
+29/01/2026 08:44:00.000 | Info | PERTE - Pertes consecutives: 1
+29/01/2026 08:53:00.000 | Info | DEBUG - EMA:5520,35/5542,00 | Vol:1,71 | Regime:Range | Trend:Sell | Trades:1
+29/01/2026 09:36:00.000 | Info | Arret drawdown: 9,55% > 2%
+29/01/2026 10:33:00.000 | Info | DEBUG - EMA:5512,39/5523,81 | Vol:0,58 | Regime:Range | Trend:Sell | Trades:1
+29/01/2026 12:13:00.000 | Info | DEBUG - EMA:5519,00/5516,74 | Vol:0,48 | Regime:Range | Trend:Buy | Trades:1
+29/01/2026 13:53:00.000 | Info | DEBUG - EMA:5520,94/5522,50 | Vol:0,88 | Regime:Range | Trend:Sell | Trades:1
+29/01/2026 15:33:00.000 | Info | DEBUG - EMA:5357,95/5466,55 | Vol:9,93 | Regime:Downtrend | Trend:Sell | Trades:1
+29/01/2026 17:13:00.000 | Info | DEBUG - EMA:5272,26/5330,92 | Vol:2,03 | Regime:Range | Trend:Sell | Trades:1
+29/01/2026 18:53:00.000 | Info | DEBUG - EMA:5346,18/5340,78 | Vol:1,22 | Regime:Range | Trend:Buy | Trades:1
+29/01/2026 20:33:00.000 | Info | DEBUG - EMA:5311,64/5323,27 | Vol:1,10 | Regime:Range | Trend:Sell | Trades:1
+29/01/2026 23:15:00.000 | Info | DEBUG - EMA:5406,20/5370,27 | Vol:2,08 | Regime:Range | Trend:Buy | Trades:1
+30/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=459,1599999999999
+30/01/2026 00:55:00.000 | Info | DEBUG - EMA:5421,86/5406,03 | Vol:1,33 | Regime:Range | Trend:Buy | Trades:0
+30/01/2026 00:55:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,33 > 0,8
+30/01/2026 02:35:00.000 | Info | DEBUG - EMA:5228,82/5327,09 | Vol:3,82 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 04:15:00.000 | Info | DEBUG - EMA:5199,51/5245,45 | Vol:1,38 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 04:15:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,38 > 0,8
+30/01/2026 05:55:00.000 | Info | DEBUG - EMA:5222,52/5229,38 | Vol:1,21 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 07:35:00.000 | Info | DEBUG - EMA:5169,33/5192,03 | Vol:1,23 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 07:35:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,23 > 0,8
+30/01/2026 09:15:00.000 | Info | DEBUG - EMA:5099,19/5146,65 | Vol:3,01 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 10:55:00.000 | Info | DEBUG - EMA:5067,96/5085,37 | Vol:1,71 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 10:55:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,71 > 0,8
+30/01/2026 12:35:00.000 | Info | DEBUG - EMA:5124,03/5109,19 | Vol:1,39 | Regime:Range | Trend:Buy | Trades:0
+30/01/2026 14:15:00.000 | Info | DEBUG - EMA:5043,70/5072,29 | Vol:2,06 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 14:15:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,06 > 0,8
+30/01/2026 15:55:00.000 | Info | DEBUG - EMA:5052,03/5060,17 | Vol:1,91 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 17:35:00.000 | Info | DEBUG - EMA:4941,67/5001,60 | Vol:2,60 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 17:35:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,60 > 0,8
+30/01/2026 19:15:00.000 | Info | DEBUG - EMA:4849,95/4891,72 | Vol:3,17 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 20:55:00.000 | Info | DEBUG - EMA:4874,72/4889,84 | Vol:2,78 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 20:55:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,78 > 0,8
+31/01/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=459,1599999999999
+01/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=459,1599999999999
+01/02/2026 23:39:00.000 | Info | DEBUG - EMA:4775,17/4838,14 | Vol:2,58 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=459,1599999999999
+02/02/2026 01:19:00.000 | Info | DEBUG - EMA:4737,14/4795,79 | Vol:8,24 | Regime:Downtrend | Trend:Sell | Trades:0
+02/02/2026 01:19:00.000 | Info | Pas de trade: Volatilite trop elevee - 8,24 > 0,8
+02/02/2026 02:59:00.000 | Info | DEBUG - EMA:4734,89/4753,75 | Vol:2,37 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 04:39:00.000 | Info | DEBUG - EMA:4674,35/4704,27 | Vol:2,25 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 04:39:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,25 > 0,8
+02/02/2026 06:19:00.000 | Info | DEBUG - EMA:4567,84/4641,17 | Vol:3,43 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 07:59:00.000 | Info | DEBUG - EMA:4568,09/4574,78 | Vol:2,53 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 07:59:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,53 > 0,8
+02/02/2026 09:39:00.000 | Info | DEBUG - EMA:4660,41/4618,81 | Vol:2,47 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 11:19:00.000 | Info | DEBUG - EMA:4713,33/4674,11 | Vol:1,74 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 11:19:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,74 > 0,8
+02/02/2026 12:59:00.000 | Info | DEBUG - EMA:4780,51/4737,63 | Vol:1,85 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 14:39:00.000 | Info | DEBUG - EMA:4728,08/4729,57 | Vol:2,86 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 14:39:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,86 > 0,8
+02/02/2026 16:19:00.000 | Info | DEBUG - EMA:4672,82/4701,63 | Vol:2,37 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 17:59:00.000 | Info | DEBUG - EMA:4676,54/4685,66 | Vol:1,65 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 17:59:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,65 > 0,8
+02/02/2026 19:39:00.000 | Info | DEBUG - EMA:4649,80/4662,90 | Vol:1,31 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 21:19:00.000 | Info | DEBUG - EMA:4668,06/4669,39 | Vol:1,02 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 21:19:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,02 > 0,8
+03/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=459,1599999999999
+03/02/2026 00:01:00.000 | Info | DEBUG - EMA:4743,27/4702,26 | Vol:1,43 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 01:41:00.000 | Info | DEBUG - EMA:4830,01/4776,74 | Vol:1,80 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 01:41:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,80 > 0,8
+03/02/2026 03:21:00.000 | Info | DEBUG - EMA:4774,72/4781,72 | Vol:1,60 | Regime:Range | Trend:Sell | Trades:0
+03/02/2026 05:01:00.000 | Info | DEBUG - EMA:4814,16/4799,43 | Vol:0,65 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 05:01:00.000 | Info | Range etroit - pas de trade
+03/02/2026 05:27:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+03/02/2026 05:27:00.000 | Info | Tentative trade: BUY 1 lots | SL:4821,965714285715 TP:4843,998571428571
+03/02/2026 05:27:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4822, TP: 4844)
+03/02/2026 05:27:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4822, TP: 4844) SUCCEEDED, Position PID28
+03/02/2026 05:27:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4829,31 | Regime:Range Trend:Buy
+03/02/2026 06:36:00.000 | Info | GAIN - Pertes consecutives reset
+03/02/2026 06:41:00.000 | Info | DEBUG - EMA:4854,65/4825,56 | Vol:1,07 | Regime:Range | Trend:Buy | Trades:1
+03/02/2026 07:15:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+03/02/2026 07:15:00.000 | Info | Tentative trade: BUY 1 lots | SL:4885,6214285714295 TP:4908,447142857142
+03/02/2026 07:15:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4886, TP: 4908)
+03/02/2026 07:15:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4886, TP: 4908) SUCCEEDED, Position PID29
+03/02/2026 07:15:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4893,23 | Regime:Range Trend:Buy
+03/02/2026 08:21:00.000 | Info | DEBUG - EMA:4918,52/4878,20 | Vol:1,15 | Regime:Range | Trend:Buy | Trades:2
+03/02/2026 08:21:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,15 > 0,8
+03/02/2026 08:42:00.000 | Info | GAIN - Pertes consecutives reset
+03/02/2026 10:01:00.000 | Info | DEBUG - EMA:4915,87/4903,52 | Vol:0,61 | Regime:Range | Trend:Buy | Trades:2
+03/02/2026 11:41:00.000 | Info | DEBUG - EMA:4908,02/4908,02 | Vol:0,82 | Regime:Range | Trend:Buy | Trades:2
+03/02/2026 11:41:00.000 | Info | Pas de trade: Volatilite trop elevee - 0,82 > 0,8
+03/02/2026 13:21:00.000 | Info | DEBUG - EMA:4918,16/4913,25 | Vol:1,27 | Regime:Range | Trend:Buy | Trades:2
+03/02/2026 15:01:00.000 | Info | DEBUG - EMA:4919,58/4919,08 | Vol:1,25 | Regime:Range | Trend:Buy | Trades:2
+03/02/2026 15:01:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,25 > 0,8
+03/02/2026 16:41:00.000 | Info | DEBUG - EMA:4961,25/4936,12 | Vol:1,37 | Regime:Range | Trend:Buy | Trades:2
+03/02/2026 18:21:00.000 | Info | DEBUG - EMA:4942,64/4942,45 | Vol:1,17 | Regime:Range | Trend:Buy | Trades:2
+03/02/2026 18:21:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,17 > 0,8
+03/02/2026 20:01:00.000 | Info | DEBUG - EMA:4926,30/4927,85 | Vol:1,20 | Regime:Range | Trend:Sell | Trades:2
+03/02/2026 21:41:00.000 | Info | DEBUG - EMA:4948,58/4938,43 | Vol:0,75 | Regime:Range | Trend:Buy | Trades:2
+03/02/2026 21:41:00.000 | Info | Range avec momentum - RSI: 30,867616006642592
+03/02/2026 21:41:00.000 | Info | Limite trades/jour: 2
+04/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=544,3
+04/02/2026 00:23:00.000 | Info | DEBUG - EMA:4965,46/4947,43 | Vol:1,16 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 02:03:00.000 | Info | DEBUG - EMA:5036,41/4997,38 | Vol:1,06 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 02:03:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,06 > 0,8
+04/02/2026 03:37:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+04/02/2026 03:37:00.000 | Info | Tentative trade: BUY 1 lots | SL:5059,5771428571425 TP:5083,825714285715
+04/02/2026 03:37:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5060, TP: 5084)
+04/02/2026 03:37:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5060, TP: 5084) SUCCEEDED, Position PID30
+04/02/2026 03:37:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5067,66 | Regime:Range Trend:Buy
+04/02/2026 03:43:00.000 | Info | DEBUG - EMA:5055,78/5032,97 | Vol:0,66 | Regime:Range | Trend:Buy | Trades:1
+04/02/2026 03:43:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+04/02/2026 05:23:00.000 | Info | DEBUG - EMA:5077,60/5058,80 | Vol:0,33 | Regime:Range | Trend:Buy | Trades:1
+04/02/2026 05:23:00.000 | Info | Range etroit - pas de trade
+04/02/2026 07:03:00.000 | Info | DEBUG - EMA:5070,51/5066,52 | Vol:0,69 | Regime:Range | Trend:Buy | Trades:1
+04/02/2026 08:43:00.000 | Info | DEBUG - EMA:5079,80/5074,91 | Vol:0,72 | Regime:Range | Trend:Buy | Trades:1
+04/02/2026 08:43:00.000 | Info | Range etroit - pas de trade
+04/02/2026 10:23:00.000 | Info | DEBUG - EMA:5056,41/5066,09 | Vol:0,71 | Regime:Range | Trend:Sell | Trades:1
+04/02/2026 11:18:00.000 | Info | PERTE - Pertes consecutives: 1
+04/02/2026 11:54:00.000 | Info | Arret drawdown: 8,32% > 2%
+04/02/2026 12:03:00.000 | Info | DEBUG - EMA:5041,45/5050,89 | Vol:0,53 | Regime:Range | Trend:Sell | Trades:1
+04/02/2026 13:43:00.000 | Info | DEBUG - EMA:5046,22/5048,14 | Vol:1,01 | Regime:Range | Trend:Sell | Trades:1
+04/02/2026 15:23:00.000 | Info | DEBUG - EMA:4993,57/5023,70 | Vol:2,33 | Regime:Range | Trend:Sell | Trades:1
+04/02/2026 17:03:00.000 | Info | DEBUG - EMA:4906,47/4954,51 | Vol:1,82 | Regime:Range | Trend:Sell | Trades:1
+04/02/2026 18:43:00.000 | Info | DEBUG - EMA:4913,43/4926,79 | Vol:1,10 | Regime:Range | Trend:Sell | Trades:1
+04/02/2026 20:23:00.000 | Info | DEBUG - EMA:4934,28/4931,81 | Vol:1,12 | Regime:Range | Trend:Buy | Trades:1
+04/02/2026 23:05:00.000 | Info | DEBUG - EMA:4964,70/4946,65 | Vol:1,16 | Regime:Range | Trend:Buy | Trades:1
+05/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=498,9999999999999
+05/02/2026 00:45:00.000 | Info | DEBUG - EMA:5013,75/4989,11 | Vol:0,46 | Regime:Range | Trend:Buy | Trades:0
+05/02/2026 00:59:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+05/02/2026 00:59:00.000 | Info | Tentative trade: BUY 1 lots | SL:5000,532857142857 TP:5019,394285714285
+05/02/2026 00:59:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5001, TP: 5019)
+05/02/2026 00:59:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5001, TP: 5019) SUCCEEDED, Position PID31
+05/02/2026 00:59:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5006,82 | Regime:Range Trend:Buy
+05/02/2026 01:16:00.000 | Info | PERTE - Pertes consecutives: 1
+05/02/2026 02:25:00.000 | Info | DEBUG - EMA:4944,79/4971,25 | Vol:2,62 | Regime:Range | Trend:Sell | Trades:1
+05/02/2026 02:25:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,62 > 0,8
+05/02/2026 04:05:00.000 | Info | DEBUG - EMA:4868,59/4905,03 | Vol:1,51 | Regime:Range | Trend:Sell | Trades:1
+05/02/2026 05:45:00.000 | Info | DEBUG - EMA:4862,54/4881,34 | Vol:2,33 | Regime:Range | Trend:Sell | Trades:1
+05/02/2026 05:45:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,33 > 0,8
+05/02/2026 07:25:00.000 | Info | DEBUG - EMA:4919,57/4903,71 | Vol:1,16 | Regime:Range | Trend:Buy | Trades:1
+05/02/2026 08:51:00.000 | Info | Arret drawdown: 9,46% > 2%
+05/02/2026 09:05:00.000 | Info | DEBUG - EMA:4912,95/4912,76 | Vol:1,66 | Regime:Range | Trend:Buy | Trades:1
+05/02/2026 10:45:00.000 | Info | DEBUG - EMA:4867,87/4885,02 | Vol:1,06 | Regime:Range | Trend:Sell | Trades:1
+05/02/2026 12:25:00.000 | Info | DEBUG - EMA:4851,98/4872,85 | Vol:1,53 | Regime:Range | Trend:Sell | Trades:1
+05/02/2026 14:05:00.000 | Info | DEBUG - EMA:4838,16/4853,78 | Vol:1,57 | Regime:Range | Trend:Sell | Trades:1
+05/02/2026 15:45:00.000 | Info | DEBUG - EMA:4829,25/4840,86 | Vol:1,59 | Regime:Range | Trend:Sell | Trades:1
+05/02/2026 17:25:00.000 | Info | DEBUG - EMA:4870,65/4852,87 | Vol:1,36 | Regime:Range | Trend:Buy | Trades:1
+05/02/2026 19:05:00.000 | Info | DEBUG - EMA:4862,47/4860,53 | Vol:0,79 | Regime:Range | Trend:Buy | Trades:1
+05/02/2026 20:45:00.000 | Info | DEBUG - EMA:4823,29/4841,59 | Vol:0,98 | Regime:Range | Trend:Sell | Trades:1
+05/02/2026 23:27:00.000 | Info | DEBUG - EMA:4771,85/4803,98 | Vol:1,06 | Regime:Range | Trend:Sell | Trades:1
+06/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=451,7999999999999
+06/02/2026 01:07:00.000 | Info | DEBUG - EMA:4735,91/4754,98 | Vol:3,31 | Regime:Range | Trend:Sell | Trades:0
+06/02/2026 02:47:00.000 | Info | DEBUG - EMA:4805,20/4772,01 | Vol:2,15 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 02:47:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,15 > 0,8
+06/02/2026 04:24:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+06/02/2026 04:24:00.000 | Info | Tentative trade: BUY 1 lots | SL:4800,652857142857 TP:4821,704285714286
+06/02/2026 04:24:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4801, TP: 4822)
+06/02/2026 04:24:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4801, TP: 4822) SUCCEEDED, Position PID32
+06/02/2026 04:24:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4807,67 | Regime:Range Trend:Buy
+06/02/2026 04:27:00.000 | Info | DEBUG - EMA:4819,41/4801,91 | Vol:0,81 | Regime:Range | Trend:Buy | Trades:1
+06/02/2026 05:39:00.000 | Info | GAIN - Pertes consecutives reset
+06/02/2026 06:07:00.000 | Info | DEBUG - EMA:4866,80/4831,99 | Vol:1,32 | Regime:Range | Trend:Buy | Trades:1
+06/02/2026 06:07:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,32 > 0,8
+06/02/2026 07:47:00.000 | Info | DEBUG - EMA:4852,45/4844,48 | Vol:0,63 | Regime:Range | Trend:Buy | Trades:1
+06/02/2026 09:27:00.000 | Info | DEBUG - EMA:4854,56/4851,32 | Vol:0,95 | Regime:Range | Trend:Buy | Trades:1
+06/02/2026 09:27:00.000 | Info | Pas de trade: Volatilite trop elevee - 0,95 > 0,8
+06/02/2026 10:03:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+06/02/2026 10:03:00.000 | Info | Tentative trade: BUY 1 lots | SL:4868,397142857143 TP:4889,195714285714
+06/02/2026 10:03:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4868, TP: 4889)
+06/02/2026 10:03:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4868, TP: 4889) SUCCEEDED, Position PID33
+06/02/2026 10:03:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4875,33 | Regime:Range Trend:Buy
+06/02/2026 11:07:00.000 | Info | DEBUG - EMA:4872,17/4862,94 | Vol:0,91 | Regime:Range | Trend:Buy | Trades:2
+06/02/2026 12:47:00.000 | Info | DEBUG - EMA:4888,27/4878,75 | Vol:0,62 | Regime:Range | Trend:Buy | Trades:2
+06/02/2026 12:47:00.000 | Info | Range avec momentum - RSI: 68,34400379690362
+06/02/2026 12:47:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+06/02/2026 13:02:00.000 | Info | GAIN - Pertes consecutives reset
+06/02/2026 14:27:00.000 | Info | DEBUG - EMA:4917,98/4904,28 | Vol:1,01 | Regime:Range | Trend:Buy | Trades:2
+06/02/2026 16:07:00.000 | Info | DEBUG - EMA:4945,22/4929,58 | Vol:0,94 | Regime:Range | Trend:Buy | Trades:2
+06/02/2026 16:07:00.000 | Info | Pas de trade: Volatilite trop elevee - 0,94 > 0,8
+06/02/2026 17:47:00.000 | Info | DEBUG - EMA:4954,21/4942,68 | Vol:0,65 | Regime:Range | Trend:Buy | Trades:2
+06/02/2026 19:27:00.000 | Info | DEBUG - EMA:4960,15/4954,18 | Vol:0,39 | Regime:Range | Trend:Buy | Trades:2
+06/02/2026 19:27:00.000 | Info | Range etroit - pas de trade
+06/02/2026 20:17:00.000 | Info | Limite trades/jour: 2
+06/02/2026 21:07:00.000 | Info | DEBUG - EMA:4950,74/4952,62 | Vol:0,48 | Regime:Range | Trend:Sell | Trades:2
+07/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=539,3199999999999
+08/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=539,3199999999999
+08/02/2026 23:51:00.000 | Info | DEBUG - EMA:5014,26/4977,67 | Vol:1,08 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=539,3199999999999
+09/02/2026 01:31:00.000 | Info | DEBUG - EMA:5021,61/5007,93 | Vol:1,01 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 03:11:00.000 | Info | DEBUG - EMA:5006,72/5003,01 | Vol:0,67 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 03:11:00.000 | Info | Range avec momentum - RSI: 66,10610060902883
+09/02/2026 03:11:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+09/02/2026 03:11:00.000 | Info | Tentative trade: BUY 1 lots | SL:5013,7528571428575 TP:5034,054285714286
+09/02/2026 03:11:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5014, TP: 5034)
+09/02/2026 03:11:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5014, TP: 5034) SUCCEEDED, Position PID34
+09/02/2026 03:11:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5020,52 | Regime:Range Trend:Buy
+09/02/2026 04:51:00.000 | Info | DEBUG - EMA:5017,90/5013,20 | Vol:0,56 | Regime:Range | Trend:Buy | Trades:1
+09/02/2026 05:41:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+09/02/2026 06:31:00.000 | Info | DEBUG - EMA:5029,72/5022,82 | Vol:0,83 | Regime:Range | Trend:Buy | Trades:1
+09/02/2026 06:31:00.000 | Info | Pas de trade: Volatilite trop elevee - 0,83 > 0,8
+09/02/2026 07:21:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+09/02/2026 08:11:00.000 | Info | DEBUG - EMA:5012,93/5018,35 | Vol:0,70 | Regime:Range | Trend:Sell | Trades:1
+09/02/2026 09:51:00.000 | Info | DEBUG - EMA:5019,54/5021,50 | Vol:0,52 | Regime:Range | Trend:Sell | Trades:1
+09/02/2026 09:51:00.000 | Info | Range etroit - pas de trade
+09/02/2026 11:31:00.000 | Info | DEBUG - EMA:4998,57/5007,11 | Vol:0,53 | Regime:Range | Trend:Sell | Trades:1
+09/02/2026 13:11:00.000 | Info | DEBUG - EMA:5016,20/5011,78 | Vol:0,76 | Regime:Range | Trend:Buy | Trades:1
+09/02/2026 13:11:00.000 | Info | Range etroit - pas de trade
+09/02/2026 14:51:00.000 | Info | DEBUG - EMA:5024,58/5015,50 | Vol:0,79 | Regime:Range | Trend:Buy | Trades:1
+09/02/2026 15:41:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+09/02/2026 16:23:00.000 | Info | GAIN - Pertes consecutives reset
+09/02/2026 16:23:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+09/02/2026 16:23:00.000 | Info | Tentative trade: BUY 1 lots | SL:5069,127142857143 TP:5084,345714285714
+09/02/2026 16:23:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5069, TP: 5084)
+09/02/2026 16:23:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5069, TP: 5084) SUCCEEDED, Position PID35
+09/02/2026 16:23:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5074,2 | Regime:Range Trend:Buy
+09/02/2026 16:31:00.000 | Info | DEBUG - EMA:5063,96/5040,44 | Vol:0,61 | Regime:Range | Trend:Buy | Trades:2
+09/02/2026 16:31:00.000 | Info | Range avec momentum - RSI: 66,24106868283145
+09/02/2026 16:31:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+09/02/2026 18:11:00.000 | Info | DEBUG - EMA:5058,61/5055,20 | Vol:0,62 | Regime:Range | Trend:Buy | Trades:2
+09/02/2026 19:51:00.000 | Info | DEBUG - EMA:5071,14/5062,01 | Vol:0,30 | Regime:Range | Trend:Buy | Trades:2
+09/02/2026 19:51:00.000 | Info | Range etroit - pas de trade
+09/02/2026 21:31:00.000 | Info | DEBUG - EMA:5068,37/5069,02 | Vol:0,64 | Regime:Range | Trend:Sell | Trades:2
+09/02/2026 23:10:00.000 | Info | PERTE - Pertes consecutives: 1
+10/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=533,4199999999998
+10/02/2026 00:13:00.000 | Info | DEBUG - EMA:5036,16/5048,96 | Vol:0,93 | Regime:Range | Trend:Sell | Trades:0
+10/02/2026 00:13:00.000 | Info | Pas de trade: Volatilite trop elevee - 0,93 > 0,8
+10/02/2026 01:53:00.000 | Info | DEBUG - EMA:5026,48/5034,59 | Vol:0,92 | Regime:Range | Trend:Sell | Trades:0
+10/02/2026 02:23:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+10/02/2026 02:23:00.000 | Info | Tentative trade: BUY 1 lots | SL:5042,63 TP:5063,449999999999
+10/02/2026 02:23:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5043, TP: 5063)
+10/02/2026 02:23:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5043, TP: 5063) SUCCEEDED, Position PID36
+10/02/2026 02:23:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5049,57 | Regime:Range Trend:Buy
+10/02/2026 03:33:00.000 | Info | DEBUG - EMA:5030,69/5035,56 | Vol:0,67 | Regime:Range | Trend:Sell | Trades:1
+10/02/2026 03:33:00.000 | Info | Range etroit - pas de trade
+10/02/2026 05:13:00.000 | Info | DEBUG - EMA:5029,44/5030,67 | Vol:0,38 | Regime:Range | Trend:Sell | Trades:1
+10/02/2026 06:03:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+10/02/2026 06:53:00.000 | Info | DEBUG - EMA:5032,26/5031,64 | Vol:0,54 | Regime:Range | Trend:Buy | Trades:1
+10/02/2026 06:53:00.000 | Info | Range avec momentum - RSI: 31,818497110640138
+10/02/2026 06:53:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+10/02/2026 08:33:00.000 | Info | DEBUG - EMA:5035,10/5032,04 | Vol:0,50 | Regime:Range | Trend:Buy | Trades:1
+10/02/2026 10:13:00.000 | Info | DEBUG - EMA:5047,34/5042,26 | Vol:0,47 | Regime:Range | Trend:Buy | Trades:1
+10/02/2026 10:13:00.000 | Info | Range avec momentum - RSI: 34,71253104746215
+10/02/2026 10:13:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+10/02/2026 11:53:00.000 | Info | DEBUG - EMA:5049,70/5046,86 | Vol:0,35 | Regime:Range | Trend:Buy | Trades:1
+10/02/2026 11:53:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+10/02/2026 12:43:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+10/02/2026 13:33:00.000 | Info | DEBUG - EMA:5040,13/5042,85 | Vol:0,74 | Regime:Range | Trend:Sell | Trades:1
+10/02/2026 13:33:00.000 | Info | Range avec momentum - RSI: 69,62933904904732
+10/02/2026 13:33:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+10/02/2026 14:23:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+10/02/2026 15:13:00.000 | Info | DEBUG - EMA:5045,48/5048,22 | Vol:1,03 | Regime:Range | Trend:Sell | Trades:1
+10/02/2026 16:53:00.000 | Info | DEBUG - EMA:5019,64/5031,03 | Vol:0,63 | Regime:Range | Trend:Sell | Trades:1
+10/02/2026 16:53:00.000 | Info | Range etroit - pas de trade
+10/02/2026 18:33:00.000 | Info | DEBUG - EMA:5017,46/5026,02 | Vol:0,82 | Regime:Range | Trend:Sell | Trades:1
+10/02/2026 20:13:00.000 | Info | DEBUG - EMA:5024,40/5022,95 | Vol:0,38 | Regime:Range | Trend:Buy | Trades:1
+10/02/2026 20:13:00.000 | Info | Range etroit - pas de trade
+10/02/2026 21:53:00.000 | Info | DEBUG - EMA:5026,27/5026,19 | Vol:0,30 | Regime:Range | Trend:Buy | Trades:1
+11/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=526,7599999999998
+11/02/2026 00:35:00.000 | Info | DEBUG - EMA:5040,09/5034,92 | Vol:0,46 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 00:35:00.000 | Info | Range avec momentum - RSI: 65,81350659975877
+11/02/2026 00:35:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+11/02/2026 02:15:00.000 | Info | DEBUG - EMA:5042,61/5039,48 | Vol:0,64 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 03:55:00.000 | Info | DEBUG - EMA:5055,20/5048,10 | Vol:0,30 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 03:55:00.000 | Info | Range etroit - pas de trade
+11/02/2026 04:45:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+11/02/2026 05:35:00.000 | Info | DEBUG - EMA:5051,84/5050,90 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 05:35:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+11/02/2026 07:15:00.000 | Info | DEBUG - EMA:5060,28/5055,63 | Vol:0,66 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 07:15:00.000 | Info | Range etroit - pas de trade
+11/02/2026 08:55:00.000 | Info | DEBUG - EMA:5052,96/5054,70 | Vol:0,31 | Regime:Range | Trend:Sell | Trades:0
+11/02/2026 09:45:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+11/02/2026 10:35:00.000 | Info | DEBUG - EMA:5067,48/5060,08 | Vol:0,47 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 10:35:00.000 | Info | Range etroit - pas de trade
+11/02/2026 10:46:00.000 | Info | GAIN - Pertes consecutives reset
+11/02/2026 11:23:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+11/02/2026 11:23:00.000 | Info | Tentative trade: BUY 1 lots | SL:5098,022857142858 TP:5110,7642857142855
+11/02/2026 11:23:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5098, TP: 5111)
+11/02/2026 11:23:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5098, TP: 5111) SUCCEEDED, Position PID37
+11/02/2026 11:23:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5102,27 | Regime:Range Trend:Buy
+11/02/2026 12:15:00.000 | Info | DEBUG - EMA:5104,80/5086,35 | Vol:0,60 | Regime:Range | Trend:Buy | Trades:1
+11/02/2026 12:42:00.000 | Info | PERTE - Pertes consecutives: 1
+11/02/2026 13:18:00.000 | Info | Arret drawdown: 7,71% > 2%
+11/02/2026 13:55:00.000 | Info | DEBUG - EMA:5067,53/5078,03 | Vol:1,18 | Regime:Range | Trend:Sell | Trades:1
+11/02/2026 15:35:00.000 | Info | DEBUG - EMA:5059,47/5068,10 | Vol:1,16 | Regime:Range | Trend:Sell | Trades:1
+11/02/2026 17:15:00.000 | Info | DEBUG - EMA:5074,06/5067,69 | Vol:0,50 | Regime:Range | Trend:Buy | Trades:1
+11/02/2026 18:55:00.000 | Info | DEBUG - EMA:5081,55/5077,32 | Vol:0,53 | Regime:Range | Trend:Buy | Trades:1
+11/02/2026 20:35:00.000 | Info | DEBUG - EMA:5084,55/5082,60 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:1
+11/02/2026 23:17:00.000 | Info | DEBUG - EMA:5079,59/5082,68 | Vol:1,48 | Regime:Range | Trend:Sell | Trades:1
+12/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=531,8599999999999
+12/02/2026 00:57:00.000 | Info | DEBUG - EMA:5061,31/5069,48 | Vol:0,43 | Regime:Range | Trend:Sell | Trades:0
+12/02/2026 00:57:00.000 | Info | Range etroit - pas de trade
+12/02/2026 02:37:00.000 | Info | DEBUG - EMA:5064,55/5064,89 | Vol:0,63 | Regime:Range | Trend:Sell | Trades:0
+12/02/2026 03:09:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+12/02/2026 03:09:00.000 | Info | Tentative trade: BUY 1 lots | SL:5067,85 TP:5081,32
+12/02/2026 03:09:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5068, TP: 5081)
+12/02/2026 03:09:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5068, TP: 5081) SUCCEEDED, Position PID38
+12/02/2026 03:09:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5072,34 | Regime:Range Trend:Buy
+12/02/2026 03:27:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+12/02/2026 04:17:00.000 | Info | DEBUG - EMA:5058,91/5062,69 | Vol:0,24 | Regime:Range | Trend:Sell | Trades:1
+12/02/2026 04:17:00.000 | Info | Range avec momentum - RSI: 33,78618551621298
+12/02/2026 04:17:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+12/02/2026 05:07:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+12/02/2026 05:57:00.000 | Info | DEBUG - EMA:5070,35/5065,90 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:1
+12/02/2026 07:37:00.000 | Info | DEBUG - EMA:5060,95/5062,62 | Vol:0,29 | Regime:Range | Trend:Sell | Trades:1
+12/02/2026 07:37:00.000 | Info | Range etroit - pas de trade
+12/02/2026 09:17:00.000 | Info | DEBUG - EMA:5068,82/5064,92 | Vol:0,39 | Regime:Range | Trend:Buy | Trades:1
+12/02/2026 10:57:00.000 | Info | DEBUG - EMA:5063,39/5066,22 | Vol:0,42 | Regime:Range | Trend:Sell | Trades:1
+12/02/2026 10:57:00.000 | Info | Range etroit - pas de trade
+12/02/2026 12:37:00.000 | Info | DEBUG - EMA:5063,42/5064,38 | Vol:0,27 | Regime:Range | Trend:Sell | Trades:1
+12/02/2026 14:17:00.000 | Info | DEBUG - EMA:5071,33/5067,13 | Vol:0,91 | Regime:Range | Trend:Buy | Trades:1
+12/02/2026 14:17:00.000 | Info | Pas de trade: Volatilite trop elevee - 0,91 > 0,8
+12/02/2026 15:57:00.000 | Info | DEBUG - EMA:5068,20/5065,24 | Vol:0,44 | Regime:Range | Trend:Buy | Trades:1
+12/02/2026 16:12:00.000 | Info | PERTE - Pertes consecutives: 1
+12/02/2026 17:37:00.000 | Info | DEBUG - EMA:4963,07/4999,60 | Vol:1,25 | Regime:Range | Trend:Sell | Trades:1
+12/02/2026 17:37:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,25 > 0,8
+12/02/2026 19:17:00.000 | Info | DEBUG - EMA:4936,22/4960,03 | Vol:0,87 | Regime:Range | Trend:Sell | Trades:1
+12/02/2026 19:49:00.000 | Info | Arret drawdown: 9,39% > 2%
+12/02/2026 20:57:00.000 | Info | DEBUG - EMA:4924,89/4942,67 | Vol:0,91 | Regime:Range | Trend:Sell | Trades:1
+12/02/2026 23:39:00.000 | Info | DEBUG - EMA:4918,46/4927,03 | Vol:0,84 | Regime:Range | Trend:Sell | Trades:1
+13/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=481,90999999999985
+13/02/2026 01:16:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+13/02/2026 01:16:00.000 | Info | Tentative trade: BUY 1 lots | SL:4962,792857142857 TP:4985,5542857142855
+13/02/2026 01:16:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4963, TP: 4986)
+13/02/2026 01:16:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4963, TP: 4986) SUCCEEDED, Position PID39
+13/02/2026 01:16:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4970,38 | Regime:Range Trend:Buy
+13/02/2026 01:19:00.000 | Info | DEBUG - EMA:4950,30/4936,09 | Vol:0,81 | Regime:Range | Trend:Buy | Trades:1
+13/02/2026 01:19:00.000 | Info | Pas de trade: Volatilite trop elevee - 0,81 > 0,8
+13/02/2026 02:59:00.000 | Info | DEBUG - EMA:4981,00/4963,76 | Vol:0,74 | Regime:Range | Trend:Buy | Trades:1
+13/02/2026 04:39:00.000 | Info | DEBUG - EMA:4984,17/4975,73 | Vol:0,34 | Regime:Range | Trend:Buy | Trades:1
+13/02/2026 04:39:00.000 | Info | Range etroit - pas de trade
+13/02/2026 06:19:00.000 | Info | DEBUG - EMA:4960,24/4969,75 | Vol:0,70 | Regime:Range | Trend:Sell | Trades:1
+13/02/2026 07:59:00.000 | Info | DEBUG - EMA:4971,51/4967,75 | Vol:0,68 | Regime:Range | Trend:Buy | Trades:1
+13/02/2026 07:59:00.000 | Info | Range etroit - pas de trade
+13/02/2026 09:39:00.000 | Info | DEBUG - EMA:4974,59/4974,16 | Vol:0,58 | Regime:Range | Trend:Buy | Trades:1
+13/02/2026 11:19:00.000 | Info | DEBUG - EMA:4956,20/4967,16 | Vol:0,68 | Regime:Range | Trend:Sell | Trades:1
+13/02/2026 11:19:00.000 | Info | Range etroit - pas de trade
+13/02/2026 12:09:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+13/02/2026 12:59:00.000 | Info | DEBUG - EMA:4966,10/4962,97 | Vol:0,53 | Regime:Range | Trend:Buy | Trades:1
+13/02/2026 14:39:00.000 | Info | DEBUG - EMA:4996,17/4979,51 | Vol:1,14 | Regime:Range | Trend:Buy | Trades:1
+13/02/2026 14:39:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,14 > 0,8
+13/02/2026 15:37:00.000 | Info | GAIN - Pertes consecutives reset
+13/02/2026 15:37:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+13/02/2026 15:37:00.000 | Info | Tentative trade: BUY 1 lots | SL:5012,67 TP:5035,950000000001
+13/02/2026 15:37:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 5013, TP: 5036)
+13/02/2026 15:37:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 5013, TP: 5036) SUCCEEDED, Position PID40
+13/02/2026 15:37:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 5020,43 | Regime:Range Trend:Buy
+13/02/2026 16:19:00.000 | Info | DEBUG - EMA:4995,83/4990,91 | Vol:0,82 | Regime:Range | Trend:Buy | Trades:2
+13/02/2026 17:59:00.000 | Info | DEBUG - EMA:5018,62/5007,75 | Vol:0,43 | Regime:Range | Trend:Buy | Trades:2
+13/02/2026 17:59:00.000 | Info | Range etroit - pas de trade
+13/02/2026 19:39:00.000 | Info | DEBUG - EMA:5038,09/5024,57 | Vol:0,43 | Regime:Range | Trend:Buy | Trades:2
+13/02/2026 21:19:00.000 | Info | DEBUG - EMA:5031,34/5028,54 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:2
+13/02/2026 21:19:00.000 | Info | Range etroit - pas de trade
+14/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=540,2599999999999
+15/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=540,2599999999999
+16/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=523,6199999999999
+16/02/2026 00:03:00.000 | Info | DEBUG - EMA:5021,83/5026,70 | Vol:0,47 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 00:53:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+16/02/2026 01:43:00.000 | Info | DEBUG - EMA:5025,09/5022,92 | Vol:0,32 | Regime:Range | Trend:Buy | Trades:0
+16/02/2026 01:43:00.000 | Info | Range etroit - pas de trade
+16/02/2026 03:23:00.000 | Info | DEBUG - EMA:5000,52/5013,64 | Vol:0,39 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 04:13:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+16/02/2026 05:03:00.000 | Info | DEBUG - EMA:4978,11/4993,04 | Vol:0,36 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 05:03:00.000 | Info | Range etroit - pas de trade
+16/02/2026 05:04:00.000 | Info | PERTE - Pertes consecutives: 1
+16/02/2026 05:19:00.000 | Info | Arret drawdown: 8,77% > 2%
+16/02/2026 06:43:00.000 | Info | DEBUG - EMA:4991,55/4990,70 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:0
+16/02/2026 08:23:00.000 | Info | DEBUG - EMA:5003,30/4997,57 | Vol:0,53 | Regime:Range | Trend:Buy | Trades:0
+16/02/2026 10:03:00.000 | Info | DEBUG - EMA:5013,18/5006,41 | Vol:0,27 | Regime:Range | Trend:Buy | Trades:0
+16/02/2026 11:43:00.000 | Info | DEBUG - EMA:5004,38/5005,80 | Vol:0,16 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 13:23:00.000 | Info | DEBUG - EMA:5000,61/5002,89 | Vol:0,37 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 15:03:00.000 | Info | DEBUG - EMA:4988,66/4995,85 | Vol:0,46 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 16:43:00.000 | Info | DEBUG - EMA:4983,35/4986,28 | Vol:0,28 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 18:23:00.000 | Info | DEBUG - EMA:4992,59/4989,97 | Vol:0,19 | Regime:Range | Trend:Buy | Trades:0
+16/02/2026 23:34:00.000 | Info | DEBUG - EMA:4993,72/4992,54 | Vol:0,55 | Regime:Range | Trend:Buy | Trades:0
+17/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=477,6999999999999
+17/02/2026 01:14:00.000 | Info | DEBUG - EMA:4957,37/4977,23 | Vol:1,04 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 01:14:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,04 > 0,8
+17/02/2026 02:54:00.000 | Info | DEBUG - EMA:4962,74/4967,15 | Vol:0,29 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 04:34:00.000 | Info | DEBUG - EMA:4955,48/4960,31 | Vol:0,35 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 04:34:00.000 | Info | Range etroit - pas de trade
+17/02/2026 06:14:00.000 | Info | DEBUG - EMA:4895,04/4926,55 | Vol:0,47 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 07:54:00.000 | Info | DEBUG - EMA:4912,90/4915,82 | Vol:0,39 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 07:54:00.000 | Info | Range etroit - pas de trade
+17/02/2026 08:13:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+17/02/2026 08:13:00.000 | Info | Tentative trade: BUY 1 lots | SL:4921,818571428572 TP:4941,532857142857
+17/02/2026 08:13:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4922, TP: 4942)
+17/02/2026 08:13:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4922, TP: 4942) SUCCEEDED, Position PID41
+17/02/2026 08:13:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4928,39 | Regime:Range Trend:Buy
+17/02/2026 09:34:00.000 | Info | DEBUG - EMA:4921,19/4919,76 | Vol:0,34 | Regime:Range | Trend:Buy | Trades:1
+17/02/2026 11:14:00.000 | Info | DEBUG - EMA:4921,32/4922,00 | Vol:0,40 | Regime:Range | Trend:Sell | Trades:1
+17/02/2026 11:14:00.000 | Info | Range avec momentum - RSI: 65,32106574218781
+17/02/2026 11:14:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+17/02/2026 12:54:00.000 | Info | DEBUG - EMA:4936,02/4929,53 | Vol:0,28 | Regime:Range | Trend:Buy | Trades:1
+17/02/2026 13:59:00.000 | Info | PERTE - Pertes consecutives: 1
+17/02/2026 14:34:00.000 | Info | DEBUG - EMA:4897,35/4913,41 | Vol:1,13 | Regime:Range | Trend:Sell | Trades:1
+17/02/2026 14:34:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,13 > 0,8
+17/02/2026 16:14:00.000 | Info | DEBUG - EMA:4876,55/4887,03 | Vol:0,97 | Regime:Range | Trend:Sell | Trades:1
+17/02/2026 17:01:00.000 | Info | Arret drawdown: 10,36% > 2%
+17/02/2026 17:54:00.000 | Info | DEBUG - EMA:4863,30/4874,97 | Vol:0,71 | Regime:Range | Trend:Sell | Trades:1
+17/02/2026 19:34:00.000 | Info | DEBUG - EMA:4888,99/4882,60 | Vol:0,59 | Regime:Range | Trend:Buy | Trades:1
+17/02/2026 21:14:00.000 | Info | DEBUG - EMA:4879,90/4880,87 | Vol:0,41 | Regime:Range | Trend:Sell | Trades:1
+17/02/2026 23:56:00.000 | Info | DEBUG - EMA:4869,57/4876,20 | Vol:0,76 | Regime:Range | Trend:Sell | Trades:1
+18/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=428,20999999999987
+18/02/2026 01:04:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+18/02/2026 01:04:00.000 | Info | Tentative trade: BUY 1 lots | SL:4879,872857142857 TP:4899,364285714285
+18/02/2026 01:04:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4880, TP: 4899)
+18/02/2026 01:04:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4880, TP: 4899) SUCCEEDED, Position PID42
+18/02/2026 01:04:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4886,37 | Regime:Range Trend:Buy
+18/02/2026 01:36:00.000 | Info | DEBUG - EMA:4884,13/4878,15 | Vol:0,45 | Regime:Range | Trend:Buy | Trades:1
+18/02/2026 01:36:00.000 | Info | Range etroit - pas de trade
+18/02/2026 02:26:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+18/02/2026 03:16:00.000 | Info | DEBUG - EMA:4907,30/4893,46 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:1
+18/02/2026 04:34:00.000 | Info | GAIN - Pertes consecutives reset
+18/02/2026 04:34:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+18/02/2026 04:34:00.000 | Info | Tentative trade: BUY 1 lots | SL:4932,792857142857 TP:4940,044285714285
+18/02/2026 04:34:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4933, TP: 4940)
+18/02/2026 04:34:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4933, TP: 4940) SUCCEEDED, Position PID43
+18/02/2026 04:34:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4935,21 | Regime:Range Trend:Buy
+18/02/2026 04:56:00.000 | Info | DEBUG - EMA:4931,51/4914,89 | Vol:0,31 | Regime:Range | Trend:Buy | Trades:2
+18/02/2026 04:56:00.000 | Info | Range etroit - pas de trade
+18/02/2026 06:36:00.000 | Info | DEBUG - EMA:4930,80/4926,00 | Vol:0,32 | Regime:Range | Trend:Buy | Trades:2
+18/02/2026 08:16:00.000 | Info | DEBUG - EMA:4931,82/4930,66 | Vol:0,32 | Regime:Range | Trend:Buy | Trades:2
+18/02/2026 08:16:00.000 | Info | Range etroit - pas de trade
+18/02/2026 09:56:00.000 | Info | DEBUG - EMA:4919,72/4924,06 | Vol:0,25 | Regime:Range | Trend:Sell | Trades:2
+18/02/2026 11:36:00.000 | Info | DEBUG - EMA:4915,22/4919,02 | Vol:0,21 | Regime:Range | Trend:Sell | Trades:2
+18/02/2026 11:36:00.000 | Info | Range etroit - pas de trade
+18/02/2026 13:16:00.000 | Info | DEBUG - EMA:4941,20/4926,93 | Vol:0,57 | Regime:Range | Trend:Buy | Trades:2
+18/02/2026 13:16:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+18/02/2026 14:39:00.000 | Info | GAIN - Pertes consecutives reset
+18/02/2026 14:56:00.000 | Info | DEBUG - EMA:4974,93/4951,97 | Vol:0,79 | Regime:Range | Trend:Buy | Trades:2
+18/02/2026 14:56:00.000 | Info | Range avec momentum - RSI: 70,4470874330051
+18/02/2026 14:56:00.000 | Info | Limite trades/jour: 2
+18/02/2026 16:36:00.000 | Info | DEBUG - EMA:4998,05/4981,92 | Vol:0,45 | Regime:Range | Trend:Buy | Trades:2
+18/02/2026 16:36:00.000 | Info | Limite trades/jour: 2
+18/02/2026 18:16:00.000 | Info | DEBUG - EMA:4999,48/4993,25 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:2
+18/02/2026 18:16:00.000 | Info | Range etroit - pas de trade
+18/02/2026 19:56:00.000 | Info | DEBUG - EMA:4983,63/4988,56 | Vol:0,37 | Regime:Range | Trend:Sell | Trades:2
+18/02/2026 21:36:00.000 | Info | DEBUG - EMA:4982,41/4984,53 | Vol:0,13 | Regime:Range | Trend:Sell | Trades:2
+18/02/2026 21:36:00.000 | Info | Range etroit - pas de trade
+19/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=512,9699999999999
+19/02/2026 00:18:00.000 | Info | DEBUG - EMA:4972,32/4978,61 | Vol:0,38 | Regime:Range | Trend:Sell | Trades:0
+19/02/2026 01:58:00.000 | Info | DEBUG - EMA:4968,89/4971,27 | Vol:0,31 | Regime:Range | Trend:Sell | Trades:0
+19/02/2026 01:58:00.000 | Info | Range etroit - pas de trade
+19/02/2026 03:36:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+19/02/2026 03:36:00.000 | Info | Tentative trade: BUY 1 lots | SL:4974,128571428571 TP:4984,242857142857
+19/02/2026 03:36:00.000 | Trade | Executing Market Order to Buy 1 XAUUSD (SL: 4974, TP: 4984)
+19/02/2026 03:36:00.000 | Trade | → Executing Market Order to Buy 1 XAUUSD (SL: 4974, TP: 4984) SUCCEEDED, Position PID44
+19/02/2026 03:36:00.000 | Info | TRADE EXECUTE: BUY 1 lots @ 4977,5 | Regime:Range Trend:Buy
+19/02/2026 03:38:00.000 | Info | DEBUG - EMA:4971,78/4971,32 | Vol:0,32 | Regime:Range | Trend:Buy | Trades:1
+19/02/2026 03:38:00.000 | Info | Trop tot: 2 min depuis dernier trade
+19/02/2026 05:18:00.000 | Info | DEBUG - EMA:4985,41/4978,91 | Vol:0,27 | Regime:Range | Trend:Buy | Trades:1
+19/02/2026 05:18:00.000 | Info | Range etroit - pas de trade
+19/02/2026 06:08:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+19/02/2026 06:58:00.000 | Info | DEBUG - EMA:5008,50/4994,02 | Vol:0,52 | Regime:Range | Trend:Buy | Trades:1
+19/02/2026 06:58:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+19/02/2026 08:38:00.000 | Info | DEBUG - EMA:5012,84/5006,80 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:1
+19/02/2026 08:38:00.000 | Info | Range etroit - pas de trade
+19/02/2026 09:28:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+19/02/2026 10:18:00.000 | Info | DEBUG - EMA:4997,11/5004,98 | Vol:0,51 | Regime:Range | Trend:Sell | Trades:1
+19/02/2026 11:58:00.000 | Info | DEBUG - EMA:4985,58/4993,88 | Vol:0,51 | Regime:Range | Trend:Sell | Trades:1
+19/02/2026 11:58:00.000 | Info | Range etroit - pas de trade
+19/02/2026 13:38:00.000 | Info | DEBUG - EMA:4985,46/4988,48 | Vol:0,69 | Regime:Range | Trend:Sell | Trades:1
+19/02/2026 13:38:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+19/02/2026 15:18:00.000 | Info | DEBUG - EMA:4997,44/4991,04 | Vol:0,76 | Regime:Range | Trend:Buy | Trades:1
+19/02/2026 15:18:00.000 | Info | Range etroit - pas de trade
+19/02/2026 16:08:00.000 | Info | Pas de trade: 1 positions deja ouvertes
+19/02/2026 16:58:00.000 | Info | DEBUG - EMA:5002,86/5000,42 | Vol:0,61 | Regime:Range | Trend:Buy | Trades:1
+19/02/2026 18:38:00.000 | Info | DEBUG - EMA:4984,25/4992,53 | Vol:0,50 | Regime:Range | Trend:Sell | Trades:1
+19/02/2026 18:38:00.000 | Info | Range etroit - pas de trade
+19/02/2026 18:42:00.000 | Info | === BOT 2026 Arrete ===
+19/02/2026 18:42:00.000 | Info | Total Trades: 44
+19/02/2026 18:42:00.000 | Info | === TRADE HISTORY ===
+19/02/2026 18:42:00.000 | Info | Total: 44, Wins: 0, Losses: 0, WinRate: 0,0%
+19/02/2026 18:42:00.000 | Info | CBot instance [Algo 2026, XAUUSD, m1] stopped.

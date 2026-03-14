@@ -1,0 +1,660 @@
+18/01/2026 00:00:00.000 | Info | CBot instance [Algo 2026, XAUUSD, m1] started.
+19/01/2026 00:00:00.000 | Info | === BOT 2026 Demarre ===
+19/01/2026 00:00:00.000 | Info | Mode: Intraday
+19/01/2026 00:00:00.000 | Info | Symbol: XAUUSD
+19/01/2026 00:00:00.000 | Info | Risk: 0,5%
+19/01/2026 00:00:00.000 | Info | ADX Threshold: 25
+19/01/2026 00:09:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 01:40:00.000 | Info | DEBUG - EMA:4663,67/4640,10 | Vol:0,68 | Regime:Range | Trend:Buy | Trades:0
+19/01/2026 01:40:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 03:20:00.000 | Info | DEBUG - EMA:4664,24/4654,13 | Vol:0,26 | Regime:Range | Trend:Buy | Trades:0
+19/01/2026 03:20:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 05:00:00.000 | Info | DEBUG - EMA:4662,69/4659,27 | Vol:0,21 | Regime:Range | Trend:Buy | Trades:0
+19/01/2026 05:00:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 06:40:00.000 | Info | DEBUG - EMA:4671,23/4666,23 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:0
+19/01/2026 06:40:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 08:20:00.000 | Info | DEBUG - EMA:4668,43/4668,04 | Vol:0,30 | Regime:Range | Trend:Buy | Trades:0
+19/01/2026 08:20:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 10:00:00.000 | Info | DEBUG - EMA:4668,60/4668,23 | Vol:0,17 | Regime:Range | Trend:Buy | Trades:0
+19/01/2026 10:00:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 11:40:00.000 | Info | DEBUG - EMA:4664,77/4666,34 | Vol:0,22 | Regime:Range | Trend:Sell | Trades:0
+19/01/2026 12:24:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 13:20:00.000 | Info | DEBUG - EMA:4670,27/4668,05 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:0
+19/01/2026 13:20:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 15:00:00.000 | Info | DEBUG - EMA:4666,95/4667,45 | Vol:0,24 | Regime:Range | Trend:Sell | Trades:0
+19/01/2026 15:00:00.000 | Info | RR insuffisant: 1,93 < 2
+19/01/2026 15:09:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 16:40:00.000 | Info | DEBUG - EMA:4671,72/4669,58 | Vol:0,17 | Regime:Range | Trend:Buy | Trades:0
+19/01/2026 16:40:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 18:20:00.000 | Info | DEBUG - EMA:4674,89/4672,28 | Vol:0,14 | Regime:Range | Trend:Buy | Trades:0
+19/01/2026 18:20:00.000 | Info | Volume trop petit: 0 < 1
+19/01/2026 23:30:00.000 | Info | DEBUG - EMA:4670,37/4672,39 | Vol:0,25 | Regime:Range | Trend:Sell | Trades:0
+19/01/2026 23:30:00.000 | Info | RR insuffisant: 1,97 < 2
+20/01/2026 00:00:00.000 | Info | Nouveau jour
+20/01/2026 01:10:00.000 | Info | DEBUG - EMA:4665,57/4667,82 | Vol:0,50 | Regime:Range | Trend:Sell | Trades:0
+20/01/2026 01:32:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 02:50:00.000 | Info | DEBUG - EMA:4671,04/4669,84 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:0
+20/01/2026 02:50:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 04:30:00.000 | Info | DEBUG - EMA:4680,74/4674,71 | Vol:0,22 | Regime:Downtrend | Trend:Buy | Trades:0
+20/01/2026 04:30:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 06:10:00.000 | Info | DEBUG - EMA:4707,10/4692,10 | Vol:0,56 | Regime:Range | Trend:Buy | Trades:0
+20/01/2026 06:10:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 07:50:00.000 | Info | DEBUG - EMA:4717,72/4706,90 | Vol:0,27 | Regime:Range | Trend:Buy | Trades:0
+20/01/2026 07:50:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 09:30:00.000 | Info | DEBUG - EMA:4726,84/4718,20 | Vol:0,38 | Regime:Downtrend | Trend:Buy | Trades:0
+20/01/2026 09:30:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 11:10:00.000 | Info | DEBUG - EMA:4727,12/4725,24 | Vol:0,28 | Regime:Range | Trend:Buy | Trades:0
+20/01/2026 11:10:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 12:50:00.000 | Info | DEBUG - EMA:4727,97/4727,49 | Vol:0,28 | Regime:Range | Trend:Buy | Trades:0
+20/01/2026 12:50:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 14:30:00.000 | Info | DEBUG - EMA:4738,78/4730,93 | Vol:0,61 | Regime:Downtrend | Trend:Buy | Trades:0
+20/01/2026 14:30:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 16:10:00.000 | Info | DEBUG - EMA:4734,65/4733,86 | Vol:0,55 | Regime:Range | Trend:Buy | Trades:0
+20/01/2026 16:10:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 17:50:00.000 | Info | DEBUG - EMA:4752,71/4744,21 | Vol:0,41 | Regime:Range | Trend:Buy | Trades:0
+20/01/2026 17:50:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 19:30:00.000 | Info | DEBUG - EMA:4760,48/4754,52 | Vol:0,35 | Regime:Range | Trend:Buy | Trades:0
+20/01/2026 19:30:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 21:10:00.000 | Info | DEBUG - EMA:4756,20/4755,76 | Vol:0,22 | Regime:Range | Trend:Buy | Trades:0
+20/01/2026 21:10:00.000 | Info | Volume trop petit: 0 < 1
+20/01/2026 23:52:00.000 | Info | DEBUG - EMA:4765,98/4760,28 | Vol:0,53 | Regime:Downtrend | Trend:Buy | Trades:0
+20/01/2026 23:52:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 00:00:00.000 | Info | Nouveau jour
+21/01/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 01:32:00.000 | Info | DEBUG - EMA:4804,04/4780,88 | Vol:0,83 | Regime:Range | Trend:Buy | Trades:0
+21/01/2026 01:32:00.000 | Info | Pas dans zone - prix: 4829,23
+21/01/2026 01:32:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 03:12:00.000 | Info | DEBUG - EMA:4835,88/4813,47 | Vol:0,57 | Regime:Range | Trend:Buy | Trades:0
+21/01/2026 03:12:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 04:52:00.000 | Info | DEBUG - EMA:4855,11/4835,58 | Vol:0,40 | Regime:Range | Trend:Buy | Trades:0
+21/01/2026 04:52:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 06:32:00.000 | Info | DEBUG - EMA:4875,56/4858,90 | Vol:0,61 | Regime:Range | Trend:Buy | Trades:0
+21/01/2026 06:32:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 08:12:00.000 | Info | DEBUG - EMA:4853,79/4854,28 | Vol:0,42 | Regime:Range | Trend:Sell | Trades:0
+21/01/2026 08:16:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 09:52:00.000 | Info | DEBUG - EMA:4864,70/4860,10 | Vol:0,38 | Regime:Range | Trend:Buy | Trades:0
+21/01/2026 09:52:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 11:32:00.000 | Info | DEBUG - EMA:4866,06/4862,99 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:0
+21/01/2026 11:32:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 13:12:00.000 | Info | DEBUG - EMA:4863,96/4863,17 | Vol:0,72 | Regime:Range | Trend:Buy | Trades:0
+21/01/2026 13:12:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 14:52:00.000 | Info | DEBUG - EMA:4859,93/4863,18 | Vol:1,10 | Regime:Range | Trend:Sell | Trades:0
+21/01/2026 16:32:00.000 | Info | DEBUG - EMA:4842,84/4850,93 | Vol:0,80 | Regime:Range | Trend:Sell | Trades:0
+21/01/2026 16:32:00.000 | Info | RR insuffisant: 1,98 < 2
+21/01/2026 18:12:00.000 | Info | DEBUG - EMA:4822,74/4833,55 | Vol:0,56 | Regime:Range | Trend:Sell | Trades:0
+21/01/2026 18:55:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 19:52:00.000 | Info | DEBUG - EMA:4802,59/4825,34 | Vol:1,92 | Regime:Range | Trend:Sell | Trades:0
+21/01/2026 21:15:00.000 | Info | Volume trop petit: 0 < 1
+21/01/2026 21:32:00.000 | Info | DEBUG - EMA:4824,20/4817,74 | Vol:0,43 | Regime:Range | Trend:Buy | Trades:0
+21/01/2026 21:32:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 00:00:00.000 | Info | Nouveau jour
+22/01/2026 00:14:00.000 | Info | DEBUG - EMA:4793,31/4807,85 | Vol:0,64 | Regime:Range | Trend:Sell | Trades:0
+22/01/2026 01:54:00.000 | Info | DEBUG - EMA:4798,11/4799,16 | Vol:0,46 | Regime:Range | Trend:Sell | Trades:0
+22/01/2026 03:34:00.000 | Info | DEBUG - EMA:4789,74/4792,73 | Vol:0,36 | Regime:Range | Trend:Sell | Trades:0
+22/01/2026 03:34:00.000 | Info | RR insuffisant: 1,95 < 2
+22/01/2026 04:04:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 05:14:00.000 | Info | DEBUG - EMA:4797,11/4795,16 | Vol:0,35 | Regime:Range | Trend:Buy | Trades:0
+22/01/2026 05:14:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 06:54:00.000 | Info | DEBUG - EMA:4822,20/4809,21 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:0
+22/01/2026 06:54:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 08:34:00.000 | Info | DEBUG - EMA:4829,23/4823,10 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:0
+22/01/2026 08:34:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 10:14:00.000 | Info | DEBUG - EMA:4823,30/4824,54 | Vol:0,30 | Regime:Range | Trend:Sell | Trades:0
+22/01/2026 10:36:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 11:54:00.000 | Info | DEBUG - EMA:4830,00/4827,28 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:0
+22/01/2026 11:54:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 13:34:00.000 | Info | DEBUG - EMA:4826,55/4827,16 | Vol:0,60 | Regime:Range | Trend:Sell | Trades:0
+22/01/2026 13:34:00.000 | Info | RR insuffisant: 1,99 < 2
+22/01/2026 14:33:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 15:14:00.000 | Info | DEBUG - EMA:4835,99/4830,18 | Vol:0,79 | Regime:Range | Trend:Buy | Trades:0
+22/01/2026 15:14:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 16:54:00.000 | Info | DEBUG - EMA:4877,08/4856,42 | Vol:0,43 | Regime:Range | Trend:Buy | Trades:0
+22/01/2026 16:54:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 18:34:00.000 | Info | DEBUG - EMA:4906,40/4883,98 | Vol:0,43 | Regime:Range | Trend:Buy | Trades:0
+22/01/2026 18:34:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 20:14:00.000 | Info | DEBUG - EMA:4917,29/4904,79 | Vol:0,30 | Regime:Range | Trend:Buy | Trades:0
+22/01/2026 20:14:00.000 | Info | Volume trop petit: 0 < 1
+22/01/2026 21:54:00.000 | Info | DEBUG - EMA:4931,04/4918,82 | Vol:0,31 | Regime:Range | Trend:Buy | Trades:0
+22/01/2026 21:54:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 00:00:00.000 | Info | Nouveau jour
+23/01/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 00:36:00.000 | Info | DEBUG - EMA:4951,70/4938,43 | Vol:0,47 | Regime:Range | Trend:Buy | Trades:0
+23/01/2026 00:36:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 02:16:00.000 | Info | DEBUG - EMA:4952,59/4947,18 | Vol:0,44 | Regime:Range | Trend:Buy | Trades:0
+23/01/2026 02:16:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 03:56:00.000 | Info | DEBUG - EMA:4951,31/4950,51 | Vol:0,41 | Regime:Range | Trend:Buy | Trades:0
+23/01/2026 03:56:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 05:36:00.000 | Info | DEBUG - EMA:4957,08/4953,89 | Vol:0,25 | Regime:Range | Trend:Buy | Trades:0
+23/01/2026 05:36:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 07:16:00.000 | Info | DEBUG - EMA:4955,19/4955,23 | Vol:0,27 | Regime:Range | Trend:Sell | Trades:0
+23/01/2026 07:18:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 08:56:00.000 | Info | DEBUG - EMA:4924,49/4941,66 | Vol:0,63 | Regime:Range | Trend:Sell | Trades:0
+23/01/2026 10:36:00.000 | Info | DEBUG - EMA:4923,33/4927,33 | Vol:0,40 | Regime:Range | Trend:Sell | Trades:0
+23/01/2026 10:36:00.000 | Info | RR insuffisant: 1,97 < 2
+23/01/2026 12:09:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 12:16:00.000 | Info | DEBUG - EMA:4927,85/4925,99 | Vol:0,36 | Regime:Downtrend | Trend:Buy | Trades:0
+23/01/2026 12:16:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 13:56:00.000 | Info | DEBUG - EMA:4935,40/4932,33 | Vol:0,55 | Regime:Range | Trend:Buy | Trades:0
+23/01/2026 13:56:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 15:36:00.000 | Info | DEBUG - EMA:4948,26/4941,68 | Vol:0,53 | Regime:Range | Trend:Buy | Trades:0
+23/01/2026 15:36:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 17:16:00.000 | Info | DEBUG - EMA:4980,50/4963,67 | Vol:0,42 | Regime:Range | Trend:Buy | Trades:0
+23/01/2026 17:16:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 18:56:00.000 | Info | DEBUG - EMA:4972,16/4971,55 | Vol:0,59 | Regime:Range | Trend:Buy | Trades:0
+23/01/2026 18:56:00.000 | Info | Volume trop petit: 0 < 1
+23/01/2026 20:36:00.000 | Info | DEBUG - EMA:4979,80/4976,24 | Vol:0,44 | Regime:Range | Trend:Buy | Trades:0
+23/01/2026 20:36:00.000 | Info | Volume trop petit: 0 < 1
+24/01/2026 00:00:00.000 | Info | Nouveau jour
+25/01/2026 00:00:00.000 | Info | Nouveau jour
+25/01/2026 23:20:00.000 | Info | DEBUG - EMA:5004,21/4987,20 | Vol:1,13 | Regime:Range | Trend:Buy | Trades:0
+26/01/2026 00:00:00.000 | Info | Nouveau jour
+26/01/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 01:00:00.000 | Info | DEBUG - EMA:5043,14/5020,20 | Vol:0,49 | Regime:Range | Trend:Buy | Trades:0
+26/01/2026 01:00:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 02:40:00.000 | Info | DEBUG - EMA:5079,86/5055,03 | Vol:0,72 | Regime:Range | Trend:Buy | Trades:0
+26/01/2026 02:40:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 04:20:00.000 | Info | DEBUG - EMA:5076,48/5069,99 | Vol:0,32 | Regime:Range | Trend:Buy | Trades:0
+26/01/2026 04:20:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 06:00:00.000 | Info | DEBUG - EMA:5067,36/5067,59 | Vol:0,49 | Regime:Range | Trend:Sell | Trades:0
+26/01/2026 06:01:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 07:40:00.000 | Info | DEBUG - EMA:5090,07/5079,87 | Vol:0,31 | Regime:Range | Trend:Buy | Trades:0
+26/01/2026 07:40:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 09:20:00.000 | Info | DEBUG - EMA:5090,61/5087,26 | Vol:0,40 | Regime:Range | Trend:Buy | Trades:0
+26/01/2026 09:20:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 11:00:00.000 | Info | DEBUG - EMA:5090,82/5088,79 | Vol:0,23 | Regime:Range | Trend:Buy | Trades:0
+26/01/2026 11:00:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 12:40:00.000 | Info | DEBUG - EMA:5089,50/5089,20 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:0
+26/01/2026 12:40:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 14:20:00.000 | Info | DEBUG - EMA:5070,18/5078,21 | Vol:0,46 | Regime:Range | Trend:Sell | Trades:0
+26/01/2026 14:49:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 16:00:00.000 | Info | DEBUG - EMA:5087,14/5083,96 | Vol:0,56 | Regime:Range | Trend:Buy | Trades:0
+26/01/2026 16:00:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 17:40:00.000 | Info | DEBUG - EMA:5089,58/5087,29 | Vol:0,60 | Regime:Range | Trend:Buy | Trades:0
+26/01/2026 17:40:00.000 | Info | Volume trop petit: 0 < 1
+26/01/2026 19:20:00.000 | Info | DEBUG - EMA:5063,13/5078,93 | Vol:1,21 | Regime:Range | Trend:Sell | Trades:0
+26/01/2026 21:00:00.000 | Info | DEBUG - EMA:5049,70/5056,63 | Vol:0,74 | Regime:Range | Trend:Sell | Trades:0
+26/01/2026 23:42:00.000 | Info | DEBUG - EMA:5040,04/5041,49 | Vol:0,56 | Regime:Downtrend | Trend:Sell | Trades:0
+26/01/2026 23:42:00.000 | Info | RR insuffisant: 1,87 < 2
+26/01/2026 23:45:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 00:00:00.000 | Info | Nouveau jour
+27/01/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 01:22:00.000 | Info | DEBUG - EMA:5048,34/5044,15 | Vol:1,24 | Regime:Range | Trend:Buy | Trades:0
+27/01/2026 01:22:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 03:02:00.000 | Info | DEBUG - EMA:5070,31/5059,15 | Vol:0,54 | Regime:Range | Trend:Buy | Trades:0
+27/01/2026 03:02:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 04:42:00.000 | Info | DEBUG - EMA:5071,60/5067,15 | Vol:0,38 | Regime:Uptrend | Trend:Buy | Trades:0
+27/01/2026 04:42:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 06:22:00.000 | Info | DEBUG - EMA:5078,91/5071,46 | Vol:0,45 | Regime:Range | Trend:Buy | Trades:0
+27/01/2026 06:22:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 08:02:00.000 | Info | DEBUG - EMA:5090,23/5082,73 | Vol:0,41 | Regime:Range | Trend:Buy | Trades:0
+27/01/2026 08:02:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 09:42:00.000 | Info | DEBUG - EMA:5086,46/5083,63 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:0
+27/01/2026 09:42:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 11:22:00.000 | Info | DEBUG - EMA:5087,22/5086,64 | Vol:0,33 | Regime:Range | Trend:Buy | Trades:0
+27/01/2026 11:22:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 13:02:00.000 | Info | DEBUG - EMA:5084,53/5084,21 | Vol:0,49 | Regime:Range | Trend:Buy | Trades:0
+27/01/2026 13:02:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 14:42:00.000 | Info | DEBUG - EMA:5069,21/5076,88 | Vol:1,24 | Regime:Range | Trend:Sell | Trades:0
+27/01/2026 14:42:00.000 | Info | RR insuffisant: 1,96 < 2
+27/01/2026 15:47:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 16:22:00.000 | Info | DEBUG - EMA:5087,99/5079,14 | Vol:0,54 | Regime:Range | Trend:Buy | Trades:0
+27/01/2026 16:22:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 18:02:00.000 | Info | DEBUG - EMA:5084,46/5083,69 | Vol:0,54 | Regime:Range | Trend:Buy | Trades:0
+27/01/2026 18:02:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 19:42:00.000 | Info | DEBUG - EMA:5088,68/5086,27 | Vol:0,27 | Regime:Range | Trend:Buy | Trades:0
+27/01/2026 19:42:00.000 | Info | Volume trop petit: 0 < 1
+27/01/2026 21:22:00.000 | Info | DEBUG - EMA:5165,90/5127,01 | Vol:0,82 | Regime:Range | Trend:Buy | Trades:0
+27/01/2026 21:22:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 00:00:00.000 | Info | Nouveau jour
+28/01/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 00:04:00.000 | Info | DEBUG - EMA:5169,26/5155,44 | Vol:0,59 | Regime:Range | Trend:Buy | Trades:0
+28/01/2026 00:04:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 01:44:00.000 | Info | DEBUG - EMA:5190,50/5172,12 | Vol:0,82 | Regime:Range | Trend:Buy | Trades:0
+28/01/2026 01:44:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 03:24:00.000 | Info | DEBUG - EMA:5234,40/5207,09 | Vol:0,52 | Regime:Range | Trend:Buy | Trades:0
+28/01/2026 03:24:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 05:04:00.000 | Info | DEBUG - EMA:5240,65/5227,11 | Vol:0,42 | Regime:Range | Trend:Buy | Trades:0
+28/01/2026 05:04:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 06:44:00.000 | Info | DEBUG - EMA:5259,58/5247,46 | Vol:0,52 | Regime:Range | Trend:Buy | Trades:0
+28/01/2026 06:44:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 08:24:00.000 | Info | DEBUG - EMA:5288,72/5270,09 | Vol:0,54 | Regime:Range | Trend:Buy | Trades:0
+28/01/2026 08:24:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 10:04:00.000 | Info | DEBUG - EMA:5277,83/5277,74 | Vol:0,41 | Regime:Range | Trend:Buy | Trades:0
+28/01/2026 10:04:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 11:44:00.000 | Info | DEBUG - EMA:5260,13/5269,78 | Vol:0,47 | Regime:Range | Trend:Sell | Trades:0
+28/01/2026 11:44:00.000 | Info | RR insuffisant: 1,95 < 2
+28/01/2026 12:59:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 13:24:00.000 | Info | DEBUG - EMA:5275,31/5270,33 | Vol:0,75 | Regime:Range | Trend:Buy | Trades:0
+28/01/2026 13:24:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 15:04:00.000 | Info | DEBUG - EMA:5277,26/5271,27 | Vol:0,83 | Regime:Downtrend | Trend:Buy | Trades:0
+28/01/2026 15:04:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 16:44:00.000 | Info | DEBUG - EMA:5282,52/5275,74 | Vol:0,83 | Regime:Range | Trend:Buy | Trades:0
+28/01/2026 16:44:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 18:24:00.000 | Info | DEBUG - EMA:5302,50/5290,52 | Vol:0,73 | Regime:Downtrend | Trend:Buy | Trades:0
+28/01/2026 18:24:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 20:04:00.000 | Info | DEBUG - EMA:5309,66/5295,62 | Vol:1,11 | Regime:Range | Trend:Buy | Trades:0
+28/01/2026 20:04:00.000 | Info | Volume trop petit: 0 < 1
+28/01/2026 21:44:00.000 | Info | DEBUG - EMA:5381,98/5346,07 | Vol:0,53 | Regime:Range | Trend:Buy | Trades:0
+28/01/2026 21:44:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 00:00:00.000 | Info | Nouveau jour
+29/01/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 00:26:00.000 | Info | DEBUG - EMA:5490,96/5435,03 | Vol:1,50 | Regime:Range | Trend:Buy | Trades:0
+29/01/2026 00:26:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 02:06:00.000 | Info | DEBUG - EMA:5523,76/5485,74 | Vol:1,65 | Regime:Range | Trend:Buy | Trades:0
+29/01/2026 02:06:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 03:46:00.000 | Info | DEBUG - EMA:5529,20/5513,36 | Vol:0,79 | Regime:Range | Trend:Buy | Trades:0
+29/01/2026 03:46:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 05:26:00.000 | Info | DEBUG - EMA:5548,47/5536,34 | Vol:1,20 | Regime:Range | Trend:Buy | Trades:0
+29/01/2026 05:26:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 07:06:00.000 | Info | DEBUG - EMA:5573,06/5558,90 | Vol:0,92 | Regime:Range | Trend:Buy | Trades:0
+29/01/2026 07:06:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 08:46:00.000 | Info | DEBUG - EMA:5524,00/5544,40 | Vol:1,54 | Regime:Range | Trend:Sell | Trades:0
+29/01/2026 08:46:00.000 | Info | Pas dans zone - prix: 5481,46
+29/01/2026 08:46:00.000 | Info | RR insuffisant: 2,00 < 2
+29/01/2026 10:26:00.000 | Info | DEBUG - EMA:5514,74/5525,15 | Vol:0,63 | Regime:Range | Trend:Sell | Trades:0
+29/01/2026 12:00:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 12:06:00.000 | Info | DEBUG - EMA:5517,28/5516,19 | Vol:0,49 | Regime:Range | Trend:Buy | Trades:0
+29/01/2026 12:06:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 13:46:00.000 | Info | DEBUG - EMA:5521,90/5522,83 | Vol:1,06 | Regime:Range | Trend:Sell | Trades:0
+29/01/2026 13:46:00.000 | Info | RR insuffisant: 1,98 < 2
+29/01/2026 14:14:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 15:26:00.000 | Info | DEBUG - EMA:5420,27/5488,45 | Vol:6,29 | Regime:Range | Trend:Sell | Trades:0
+29/01/2026 17:06:00.000 | Info | DEBUG - EMA:5267,21/5334,04 | Vol:2,29 | Regime:Range | Trend:Sell | Trades:0
+29/01/2026 18:08:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 18:46:00.000 | Info | DEBUG - EMA:5342,69/5339,60 | Vol:1,33 | Regime:Range | Trend:Buy | Trades:0
+29/01/2026 18:46:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 20:26:00.000 | Info | DEBUG - EMA:5310,23/5323,79 | Vol:1,01 | Regime:Range | Trend:Sell | Trades:0
+29/01/2026 20:47:00.000 | Info | Volume trop petit: 0 < 1
+29/01/2026 23:08:00.000 | Info | DEBUG - EMA:5399,32/5366,10 | Vol:2,23 | Regime:Range | Trend:Buy | Trades:0
+29/01/2026 23:08:00.000 | Info | Volume trop petit: 0 < 1
+30/01/2026 00:00:00.000 | Info | Nouveau jour
+30/01/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+30/01/2026 00:48:00.000 | Info | DEBUG - EMA:5425,20/5405,65 | Vol:1,45 | Regime:Range | Trend:Buy | Trades:0
+30/01/2026 00:48:00.000 | Info | Volume trop petit: 0 < 1
+30/01/2026 02:28:00.000 | Info | DEBUG - EMA:5250,92/5339,17 | Vol:4,44 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 04:08:00.000 | Info | DEBUG - EMA:5194,09/5247,57 | Vol:1,47 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 05:48:00.000 | Info | DEBUG - EMA:5224,71/5230,37 | Vol:1,34 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 05:48:00.000 | Info | RR insuffisant: 1,98 < 2
+30/01/2026 07:28:00.000 | Info | DEBUG - EMA:5171,45/5194,12 | Vol:1,15 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 09:08:00.000 | Info | DEBUG - EMA:5117,42/5154,13 | Vol:2,27 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 10:48:00.000 | Info | DEBUG - EMA:5060,95/5085,07 | Vol:1,95 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 10:48:00.000 | Info | RR insuffisant: 1,98 < 2
+30/01/2026 11:13:00.000 | Info | Volume trop petit: 0 < 1
+30/01/2026 12:28:00.000 | Info | DEBUG - EMA:5123,33/5107,94 | Vol:1,43 | Regime:Range | Trend:Buy | Trades:0
+30/01/2026 12:28:00.000 | Info | Volume trop petit: 0 < 1
+30/01/2026 14:08:00.000 | Info | DEBUG - EMA:5040,93/5073,74 | Vol:2,32 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 15:48:00.000 | Info | DEBUG - EMA:5050,79/5060,44 | Vol:1,93 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 15:48:00.000 | Info | RR insuffisant: 1,99 < 2
+30/01/2026 17:28:00.000 | Info | DEBUG - EMA:4951,44/5008,13 | Vol:2,92 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 19:08:00.000 | Info | DEBUG - EMA:4836,19/4891,62 | Vol:3,56 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 19:53:00.000 | Info | Volume trop petit: 0 < 1
+30/01/2026 20:48:00.000 | Info | DEBUG - EMA:4881,99/4892,53 | Vol:2,81 | Regime:Range | Trend:Sell | Trades:0
+30/01/2026 20:48:00.000 | Info | RR insuffisant: 1,99 < 2
+31/01/2026 00:00:00.000 | Info | Nouveau jour
+01/02/2026 00:00:00.000 | Info | Nouveau jour
+01/02/2026 23:32:00.000 | Info | DEBUG - EMA:4779,80/4843,80 | Vol:2,98 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 00:00:00.000 | Info | Nouveau jour
+02/02/2026 01:12:00.000 | Info | DEBUG - EMA:4760,99/4805,48 | Vol:6,96 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 02:52:00.000 | Info | DEBUG - EMA:4739,74/4756,16 | Vol:2,31 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 02:52:00.000 | Info | RR insuffisant: 2,00 < 2
+02/02/2026 04:32:00.000 | Info | DEBUG - EMA:4672,45/4705,99 | Vol:2,37 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 06:12:00.000 | Info | DEBUG - EMA:4580,34/4649,29 | Vol:3,73 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 07:52:00.000 | Info | DEBUG - EMA:4558,71/4573,16 | Vol:2,62 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 07:52:00.000 | Info | RR insuffisant: 1,99 < 2
+02/02/2026 08:11:00.000 | Info | Volume trop petit: 0 < 1
+02/02/2026 09:32:00.000 | Info | DEBUG - EMA:4649,17/4613,27 | Vol:2,74 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 09:32:00.000 | Info | Volume trop petit: 0 < 1
+02/02/2026 11:12:00.000 | Info | DEBUG - EMA:4701,94/4668,72 | Vol:1,43 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 11:12:00.000 | Info | Volume trop petit: 0 < 1
+02/02/2026 12:52:00.000 | Info | DEBUG - EMA:4778,80/4734,14 | Vol:1,46 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 12:52:00.000 | Info | Volume trop petit: 0 < 1
+02/02/2026 14:32:00.000 | Info | DEBUG - EMA:4714,83/4726,74 | Vol:2,48 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 14:41:00.000 | Info | Volume trop petit: 0 < 1
+02/02/2026 16:12:00.000 | Info | DEBUG - EMA:4667,48/4702,50 | Vol:2,56 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 17:52:00.000 | Info | DEBUG - EMA:4674,66/4685,89 | Vol:1,61 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 17:52:00.000 | Info | RR insuffisant: 1,99 < 2
+02/02/2026 19:32:00.000 | Info | DEBUG - EMA:4647,83/4663,41 | Vol:1,31 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 19:50:00.000 | Info | Volume trop petit: 0 < 1
+02/02/2026 21:12:00.000 | Info | DEBUG - EMA:4666,13/4669,03 | Vol:1,59 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 21:28:00.000 | Info | Volume trop petit: 0 < 1
+02/02/2026 23:54:00.000 | Info | DEBUG - EMA:4733,10/4697,02 | Vol:1,23 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 23:54:00.000 | Info | Pas dans zone - prix: 4766,9
+02/02/2026 23:54:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 00:00:00.000 | Info | Nouveau jour
+03/02/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 01:34:00.000 | Info | DEBUG - EMA:4826,81/4772,13 | Vol:1,77 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 01:34:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 03:14:00.000 | Info | DEBUG - EMA:4778,03/4782,97 | Vol:1,61 | Regime:Range | Trend:Sell | Trades:0
+03/02/2026 03:43:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 04:54:00.000 | Info | DEBUG - EMA:4814,44/4798,42 | Vol:0,63 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 04:54:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 06:34:00.000 | Info | DEBUG - EMA:4847,14/4821,77 | Vol:1,03 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 06:34:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 08:14:00.000 | Info | DEBUG - EMA:4912,66/4873,96 | Vol:1,28 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 08:14:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 09:54:00.000 | Info | DEBUG - EMA:4915,42/4902,53 | Vol:0,71 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 09:54:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 11:34:00.000 | Info | DEBUG - EMA:4905,85/4907,53 | Vol:1,09 | Regime:Range | Trend:Sell | Trades:0
+03/02/2026 11:41:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 13:14:00.000 | Info | DEBUG - EMA:4916,74/4912,56 | Vol:1,48 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 13:14:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 14:54:00.000 | Info | DEBUG - EMA:4919,07/4918,92 | Vol:1,25 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 14:54:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 16:34:00.000 | Info | DEBUG - EMA:4952,89/4932,43 | Vol:1,08 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 16:34:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 18:14:00.000 | Info | DEBUG - EMA:4942,40/4942,38 | Vol:1,44 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 18:14:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 19:54:00.000 | Info | DEBUG - EMA:4926,88/4928,09 | Vol:1,25 | Regime:Range | Trend:Sell | Trades:0
+03/02/2026 19:54:00.000 | Info | RR insuffisant: 1,99 < 2
+03/02/2026 20:31:00.000 | Info | Volume trop petit: 0 < 1
+03/02/2026 21:34:00.000 | Info | DEBUG - EMA:4949,36/4937,85 | Vol:0,56 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 21:34:00.000 | Info | Volume trop petit: 0 < 1
+04/02/2026 00:00:00.000 | Info | Nouveau jour
+04/02/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+04/02/2026 00:16:00.000 | Info | DEBUG - EMA:4955,86/4943,96 | Vol:0,99 | Regime:Downtrend | Trend:Buy | Trades:0
+04/02/2026 00:16:00.000 | Info | Volume trop petit: 0 < 1
+04/02/2026 01:56:00.000 | Info | DEBUG - EMA:5031,85/4993,57 | Vol:1,04 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 01:56:00.000 | Info | Volume trop petit: 0 < 1
+04/02/2026 03:36:00.000 | Info | DEBUG - EMA:5051,25/5030,31 | Vol:0,83 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 03:36:00.000 | Info | Volume trop petit: 0 < 1
+04/02/2026 05:16:00.000 | Info | DEBUG - EMA:5076,36/5057,15 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 05:16:00.000 | Info | Volume trop petit: 0 < 1
+04/02/2026 06:56:00.000 | Info | DEBUG - EMA:5069,39/5065,97 | Vol:0,80 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 06:56:00.000 | Info | Volume trop petit: 0 < 1
+04/02/2026 08:36:00.000 | Info | DEBUG - EMA:5080,54/5074,74 | Vol:0,64 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 08:36:00.000 | Info | Volume trop petit: 0 < 1
+04/02/2026 10:16:00.000 | Info | DEBUG - EMA:5057,93/5067,14 | Vol:0,66 | Regime:Range | Trend:Sell | Trades:0
+04/02/2026 11:56:00.000 | Info | DEBUG - EMA:5038,49/5050,91 | Vol:0,50 | Regime:Range | Trend:Sell | Trades:0
+04/02/2026 11:56:00.000 | Info | RR insuffisant: 1,84 < 2
+04/02/2026 13:36:00.000 | Info | DEBUG - EMA:5046,63/5048,36 | Vol:0,87 | Regime:Range | Trend:Sell | Trades:0
+04/02/2026 13:57:00.000 | Info | Volume trop petit: 0 < 1
+04/02/2026 15:16:00.000 | Info | DEBUG - EMA:5000,40/5027,37 | Vol:2,02 | Regime:Range | Trend:Sell | Trades:0
+04/02/2026 16:56:00.000 | Info | DEBUG - EMA:4908,45/4958,43 | Vol:2,31 | Regime:Range | Trend:Sell | Trades:0
+04/02/2026 16:56:00.000 | Info | RR insuffisant: 1,99 < 2
+04/02/2026 18:36:00.000 | Info | DEBUG - EMA:4913,30/4927,74 | Vol:1,25 | Regime:Range | Trend:Sell | Trades:0
+04/02/2026 19:18:00.000 | Info | Volume trop petit: 0 < 1
+04/02/2026 20:16:00.000 | Info | DEBUG - EMA:4936,95/4932,24 | Vol:0,85 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 20:16:00.000 | Info | Volume trop petit: 0 < 1
+04/02/2026 21:56:00.000 | Info | DEBUG - EMA:4957,78/4943,83 | Vol:0,54 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 21:56:00.000 | Info | Volume trop petit: 0 < 1
+05/02/2026 00:00:00.000 | Info | Nouveau jour
+05/02/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+05/02/2026 00:38:00.000 | Info | DEBUG - EMA:5012,73/4987,10 | Vol:0,56 | Regime:Range | Trend:Buy | Trades:0
+05/02/2026 00:38:00.000 | Info | Volume trop petit: 0 < 1
+05/02/2026 02:18:00.000 | Info | DEBUG - EMA:4951,29/4974,65 | Vol:2,81 | Regime:Range | Trend:Sell | Trades:0
+05/02/2026 03:58:00.000 | Info | DEBUG - EMA:4866,91/4907,27 | Vol:1,82 | Regime:Range | Trend:Sell | Trades:0
+05/02/2026 03:58:00.000 | Info | RR insuffisant: 1,98 < 2
+05/02/2026 05:38:00.000 | Info | DEBUG - EMA:4858,44/4881,83 | Vol:2,12 | Regime:Range | Trend:Sell | Trades:0
+05/02/2026 06:11:00.000 | Info | Volume trop petit: 0 < 1
+05/02/2026 07:18:00.000 | Info | DEBUG - EMA:4919,60/4902,59 | Vol:1,09 | Regime:Range | Trend:Buy | Trades:0
+05/02/2026 07:18:00.000 | Info | Volume trop petit: 0 < 1
+05/02/2026 08:58:00.000 | Info | DEBUG - EMA:4919,31/4914,14 | Vol:1,00 | Regime:Range | Trend:Buy | Trades:0
+05/02/2026 08:58:00.000 | Info | Volume trop petit: 0 < 1
+05/02/2026 10:38:00.000 | Info | DEBUG - EMA:4866,12/4885,89 | Vol:1,29 | Regime:Range | Trend:Sell | Trades:0
+05/02/2026 12:18:00.000 | Info | DEBUG - EMA:4861,22/4876,45 | Vol:1,35 | Regime:Range | Trend:Sell | Trades:0
+05/02/2026 13:58:00.000 | Info | DEBUG - EMA:4842,20/4855,82 | Vol:1,45 | Regime:Range | Trend:Sell | Trades:0
+05/02/2026 13:58:00.000 | Info | RR insuffisant: 1,99 < 2
+05/02/2026 15:38:00.000 | Info | DEBUG - EMA:4831,37/4842,13 | Vol:1,64 | Regime:Range | Trend:Sell | Trades:0
+05/02/2026 16:37:00.000 | Info | Volume trop petit: 0 < 1
+05/02/2026 17:18:00.000 | Info | DEBUG - EMA:4871,12/4851,70 | Vol:1,20 | Regime:Range | Trend:Buy | Trades:0
+05/02/2026 17:18:00.000 | Info | Volume trop petit: 0 < 1
+05/02/2026 18:58:00.000 | Info | DEBUG - EMA:4863,72/4860,66 | Vol:0,78 | Regime:Range | Trend:Buy | Trades:0
+05/02/2026 18:58:00.000 | Info | Volume trop petit: 0 < 1
+05/02/2026 20:38:00.000 | Info | DEBUG - EMA:4827,02/4843,76 | Vol:0,94 | Regime:Range | Trend:Sell | Trades:0
+05/02/2026 23:20:00.000 | Info | DEBUG - EMA:4776,68/4807,38 | Vol:1,19 | Regime:Range | Trend:Sell | Trades:0
+06/02/2026 00:00:00.000 | Info | Nouveau jour
+06/02/2026 01:00:00.000 | Info | DEBUG - EMA:4737,00/4756,69 | Vol:1,53 | Regime:Range | Trend:Sell | Trades:0
+06/02/2026 01:00:00.000 | Info | RR insuffisant: 1,95 < 2
+06/02/2026 02:04:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 02:40:00.000 | Info | DEBUG - EMA:4797,87/4767,94 | Vol:2,18 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 02:40:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 04:20:00.000 | Info | DEBUG - EMA:4820,25/4800,84 | Vol:0,70 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 04:20:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 06:00:00.000 | Info | DEBUG - EMA:4861,03/4828,15 | Vol:1,23 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 06:00:00.000 | Info | Pas dans zone - prix: 4897,59
+06/02/2026 06:00:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 07:40:00.000 | Info | DEBUG - EMA:4851,62/4843,72 | Vol:0,69 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 07:40:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 09:20:00.000 | Info | DEBUG - EMA:4853,48/4850,84 | Vol:0,88 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 09:20:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 11:00:00.000 | Info | DEBUG - EMA:4870,67/4861,90 | Vol:0,53 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 11:00:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 12:40:00.000 | Info | DEBUG - EMA:4886,35/4877,65 | Vol:0,69 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 12:40:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 14:20:00.000 | Info | DEBUG - EMA:4922,44/4904,28 | Vol:0,94 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 14:20:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 16:00:00.000 | Info | DEBUG - EMA:4944,53/4928,30 | Vol:0,92 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 16:00:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 17:40:00.000 | Info | DEBUG - EMA:4953,83/4941,76 | Vol:0,85 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 17:40:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 19:20:00.000 | Info | DEBUG - EMA:4960,32/4953,78 | Vol:0,41 | Regime:Range | Trend:Buy | Trades:0
+06/02/2026 19:20:00.000 | Info | Volume trop petit: 0 < 1
+06/02/2026 21:00:00.000 | Info | DEBUG - EMA:4950,02/4952,61 | Vol:0,56 | Regime:Range | Trend:Sell | Trades:0
+06/02/2026 21:00:00.000 | Info | RR insuffisant: 1,87 < 2
+06/02/2026 21:38:00.000 | Info | Volume trop petit: 0 < 1
+07/02/2026 00:00:00.000 | Info | Nouveau jour
+08/02/2026 00:00:00.000 | Info | Nouveau jour
+08/02/2026 23:44:00.000 | Info | DEBUG - EMA:5006,35/4973,24 | Vol:1,27 | Regime:Range | Trend:Buy | Trades:0
+08/02/2026 23:44:00.000 | Info | Weekend ferme
+09/02/2026 00:00:00.000 | Info | Nouveau jour
+09/02/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 01:24:00.000 | Info | DEBUG - EMA:5022,94/5007,25 | Vol:1,30 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 01:24:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 03:04:00.000 | Info | DEBUG - EMA:5003,05/5001,93 | Vol:0,88 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 03:04:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 04:44:00.000 | Info | DEBUG - EMA:5018,83/5013,06 | Vol:0,47 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 04:44:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 06:24:00.000 | Info | DEBUG - EMA:5030,70/5022,55 | Vol:0,85 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 06:24:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 08:04:00.000 | Info | DEBUG - EMA:5010,97/5018,30 | Vol:0,66 | Regime:Range | Trend:Sell | Trades:0
+09/02/2026 08:04:00.000 | Info | RR insuffisant: 1,92 < 2
+09/02/2026 08:29:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 09:44:00.000 | Info | DEBUG - EMA:5021,99/5022,19 | Vol:0,58 | Regime:Range | Trend:Sell | Trades:0
+09/02/2026 11:24:00.000 | Info | DEBUG - EMA:4996,66/5007,31 | Vol:0,65 | Regime:Range | Trend:Sell | Trades:0
+09/02/2026 12:08:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 13:04:00.000 | Info | DEBUG - EMA:5014,17/5011,01 | Vol:0,79 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 13:04:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 14:44:00.000 | Info | DEBUG - EMA:5021,40/5014,12 | Vol:0,94 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 14:44:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 16:24:00.000 | Info | DEBUG - EMA:5060,24/5037,90 | Vol:0,46 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 16:24:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 18:04:00.000 | Info | DEBUG - EMA:5059,69/5055,20 | Vol:0,86 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 18:04:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 19:44:00.000 | Info | DEBUG - EMA:5069,90/5061,06 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 19:44:00.000 | Info | Volume trop petit: 0 < 1
+09/02/2026 21:24:00.000 | Info | DEBUG - EMA:5071,59/5069,78 | Vol:0,49 | Regime:Range | Trend:Buy | Trades:0
+09/02/2026 21:24:00.000 | Info | Volume trop petit: 0 < 1
+10/02/2026 00:00:00.000 | Info | Nouveau jour
+10/02/2026 00:06:00.000 | Info | DEBUG - EMA:5034,94/5049,60 | Vol:0,86 | Regime:Range | Trend:Sell | Trades:0
+10/02/2026 00:06:00.000 | Info | RR insuffisant: 1,98 < 2
+10/02/2026 01:46:00.000 | Info | DEBUG - EMA:5024,84/5034,81 | Vol:0,82 | Regime:Range | Trend:Sell | Trades:0
+10/02/2026 02:21:00.000 | Info | Volume trop petit: 0 < 1
+10/02/2026 03:26:00.000 | Info | DEBUG - EMA:5032,34/5036,29 | Vol:0,75 | Regime:Range | Trend:Sell | Trades:0
+10/02/2026 05:06:00.000 | Info | DEBUG - EMA:5028,85/5030,62 | Vol:0,40 | Regime:Range | Trend:Sell | Trades:0
+10/02/2026 05:06:00.000 | Info | RR insuffisant: 1,97 < 2
+10/02/2026 05:56:00.000 | Info | Volume trop petit: 0 < 1
+10/02/2026 06:46:00.000 | Info | DEBUG - EMA:5033,59/5031,88 | Vol:0,51 | Regime:Range | Trend:Buy | Trades:0
+10/02/2026 06:46:00.000 | Info | Volume trop petit: 0 < 1
+10/02/2026 08:26:00.000 | Info | DEBUG - EMA:5034,38/5031,66 | Vol:0,57 | Regime:Range | Trend:Buy | Trades:0
+10/02/2026 08:26:00.000 | Info | Volume trop petit: 0 < 1
+10/02/2026 10:06:00.000 | Info | DEBUG - EMA:5048,00/5042,02 | Vol:0,47 | Regime:Range | Trend:Buy | Trades:0
+10/02/2026 10:06:00.000 | Info | Volume trop petit: 0 < 1
+10/02/2026 11:46:00.000 | Info | DEBUG - EMA:5048,88/5046,48 | Vol:0,37 | Regime:Range | Trend:Buy | Trades:0
+10/02/2026 11:46:00.000 | Info | Volume trop petit: 0 < 1
+10/02/2026 13:26:00.000 | Info | DEBUG - EMA:5038,49/5042,71 | Vol:0,58 | Regime:Range | Trend:Sell | Trades:0
+10/02/2026 13:43:00.000 | Info | Volume trop petit: 0 < 1
+10/02/2026 15:06:00.000 | Info | DEBUG - EMA:5047,10/5048,79 | Vol:0,89 | Regime:Range | Trend:Sell | Trades:0
+10/02/2026 15:06:00.000 | Info | RR insuffisant: 1,98 < 2
+10/02/2026 16:46:00.000 | Info | DEBUG - EMA:5019,39/5031,80 | Vol:0,51 | Regime:Range | Trend:Sell | Trades:0
+10/02/2026 17:44:00.000 | Info | Volume trop petit: 0 < 1
+10/02/2026 18:26:00.000 | Info | DEBUG - EMA:5020,00/5027,22 | Vol:0,69 | Regime:Range | Trend:Sell | Trades:0
+10/02/2026 19:51:00.000 | Info | Volume trop petit: 0 < 1
+10/02/2026 20:06:00.000 | Info | DEBUG - EMA:5024,38/5022,84 | Vol:0,34 | Regime:Range | Trend:Buy | Trades:0
+10/02/2026 20:06:00.000 | Info | Volume trop petit: 0 < 1
+10/02/2026 21:46:00.000 | Info | DEBUG - EMA:5026,78/5026,31 | Vol:0,21 | Regime:Range | Trend:Buy | Trades:0
+10/02/2026 21:46:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 00:00:00.000 | Info | Nouveau jour
+11/02/2026 00:00:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 00:28:00.000 | Info | DEBUG - EMA:5038,74/5034,25 | Vol:0,69 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 00:28:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 02:08:00.000 | Info | DEBUG - EMA:5043,87/5039,52 | Vol:0,63 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 02:08:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 03:48:00.000 | Info | DEBUG - EMA:5055,04/5047,55 | Vol:0,30 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 03:48:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 05:28:00.000 | Info | DEBUG - EMA:5050,50/5050,53 | Vol:0,30 | Regime:Range | Trend:Sell | Trades:0
+11/02/2026 05:29:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 07:08:00.000 | Info | DEBUG - EMA:5059,13/5055,02 | Vol:0,44 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 07:08:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 08:48:00.000 | Info | DEBUG - EMA:5052,99/5054,83 | Vol:0,38 | Regime:Range | Trend:Sell | Trades:0
+11/02/2026 09:38:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 10:28:00.000 | Info | DEBUG - EMA:5066,55/5059,33 | Vol:0,44 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 10:28:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 12:08:00.000 | Info | DEBUG - EMA:5105,09/5085,08 | Vol:0,64 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 12:08:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 13:48:00.000 | Info | DEBUG - EMA:5068,05/5078,90 | Vol:1,57 | Regime:Range | Trend:Sell | Trades:0
+11/02/2026 15:28:00.000 | Info | DEBUG - EMA:5062,15/5069,34 | Vol:1,23 | Regime:Range | Trend:Sell | Trades:0
+11/02/2026 16:44:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 17:08:00.000 | Info | DEBUG - EMA:5070,71/5066,48 | Vol:0,48 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 17:08:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 18:48:00.000 | Info | DEBUG - EMA:5080,71/5076,82 | Vol:0,47 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 18:48:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 20:28:00.000 | Info | DEBUG - EMA:5085,59/5082,68 | Vol:0,33 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 20:28:00.000 | Info | Volume trop petit: 0 < 1
+11/02/2026 23:10:00.000 | Info | DEBUG - EMA:5084,74/5084,07 | Vol:0,97 | Regime:Range | Trend:Buy | Trades:0
+11/02/2026 23:10:00.000 | Info | Volume trop petit: 0 < 1
+12/02/2026 00:00:00.000 | Info | Nouveau jour
+12/02/2026 00:50:00.000 | Info | DEBUG - EMA:5061,06/5070,01 | Vol:0,40 | Regime:Range | Trend:Sell | Trades:0
+12/02/2026 02:30:00.000 | Info | DEBUG - EMA:5064,67/5064,94 | Vol:0,54 | Regime:Range | Trend:Sell | Trades:0
+12/02/2026 02:34:00.000 | Info | Volume trop petit: 0 < 1
+12/02/2026 04:10:00.000 | Info | DEBUG - EMA:5060,07/5063,22 | Vol:0,34 | Regime:Range | Trend:Sell | Trades:0
+12/02/2026 04:10:00.000 | Info | RR insuffisant: 1,96 < 2
+12/02/2026 05:06:00.000 | Info | Volume trop petit: 0 < 1
+12/02/2026 05:50:00.000 | Info | DEBUG - EMA:5069,37/5065,36 | Vol:0,33 | Regime:Range | Trend:Buy | Trades:0
+12/02/2026 05:50:00.000 | Info | Volume trop petit: 0 < 1
+12/02/2026 07:30:00.000 | Info | DEBUG - EMA:5060,52/5062,64 | Vol:0,37 | Regime:Range | Trend:Sell | Trades:0
+12/02/2026 08:07:00.000 | Info | Volume trop petit: 0 < 1
+12/02/2026 09:10:00.000 | Info | DEBUG - EMA:5067,22/5064,28 | Vol:0,43 | Regime:Range | Trend:Buy | Trades:0
+12/02/2026 09:10:00.000 | Info | Volume trop petit: 0 < 1
+12/02/2026 10:50:00.000 | Info | DEBUG - EMA:5064,74/5066,73 | Vol:0,34 | Regime:Range | Trend:Sell | Trades:0
+12/02/2026 12:30:00.000 | Info | DEBUG - EMA:5062,85/5064,33 | Vol:0,29 | Regime:Range | Trend:Sell | Trades:0
+12/02/2026 13:25:00.000 | Info | Volume trop petit: 0 < 1
+12/02/2026 14:10:00.000 | Info | DEBUG - EMA:5072,75/5067,11 | Vol:0,68 | Regime:Range | Trend:Buy | Trades:0
+12/02/2026 14:10:00.000 | Info | Volume trop petit: 0 < 1
+12/02/2026 15:50:00.000 | Info | DEBUG - EMA:5067,10/5064,78 | Vol:0,43 | Regime:Range | Trend:Buy | Trades:0
+12/02/2026 15:50:00.000 | Info | Volume trop petit: 0 < 1
+12/02/2026 17:30:00.000 | Info | DEBUG - EMA:4963,05/5002,26 | Vol:1,49 | Regime:Range | Trend:Sell | Trades:0
+12/02/2026 19:10:00.000 | Info | DEBUG - EMA:4937,41/4962,03 | Vol:0,93 | Regime:Range | Trend:Sell | Trades:0
+12/02/2026 19:10:00.000 | Info | RR insuffisant: 1,99 < 2
+12/02/2026 20:50:00.000 | Info | DEBUG - EMA:4927,53/4944,55 | Vol:0,71 | Regime:Range | Trend:Sell | Trades:0
+12/02/2026 23:32:00.000 | Info | DEBUG - EMA:4917,54/4927,43 | Vol:0,83 | Regime:Range | Trend:Sell | Trades:0
+13/02/2026 00:00:00.000 | Info | Nouveau jour
+13/02/2026 00:17:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 01:12:00.000 | Info | DEBUG - EMA:4944,98/4933,87 | Vol:1,20 | Regime:Downtrend | Trend:Buy | Trades:0
+13/02/2026 01:12:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 02:52:00.000 | Info | DEBUG - EMA:4979,38/4962,15 | Vol:0,96 | Regime:Range | Trend:Buy | Trades:0
+13/02/2026 02:52:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 04:32:00.000 | Info | DEBUG - EMA:4984,89/4975,27 | Vol:0,36 | Regime:Range | Trend:Buy | Trades:0
+13/02/2026 04:32:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 06:12:00.000 | Info | DEBUG - EMA:4961,64/4970,75 | Vol:0,78 | Regime:Range | Trend:Sell | Trades:0
+13/02/2026 06:12:00.000 | Info | RR insuffisant: 1,91 < 2
+13/02/2026 07:36:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 07:52:00.000 | Info | DEBUG - EMA:4969,96/4967,13 | Vol:0,62 | Regime:Range | Trend:Buy | Trades:0
+13/02/2026 07:52:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 09:32:00.000 | Info | DEBUG - EMA:4976,69/4974,60 | Vol:0,58 | Regime:Range | Trend:Buy | Trades:0
+13/02/2026 09:32:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 11:12:00.000 | Info | DEBUG - EMA:4958,77/4968,53 | Vol:0,98 | Regime:Range | Trend:Sell | Trades:0
+13/02/2026 11:12:00.000 | Info | RR insuffisant: 1,99 < 2
+13/02/2026 12:34:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 12:52:00.000 | Info | DEBUG - EMA:4965,07/4962,52 | Vol:0,44 | Regime:Range | Trend:Buy | Trades:0
+13/02/2026 12:52:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 14:32:00.000 | Info | DEBUG - EMA:4994,46/4977,88 | Vol:0,88 | Regime:Range | Trend:Buy | Trades:0
+13/02/2026 14:32:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 16:12:00.000 | Info | DEBUG - EMA:4994,42/4990,25 | Vol:0,88 | Regime:Range | Trend:Buy | Trades:0
+13/02/2026 16:12:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 17:52:00.000 | Info | DEBUG - EMA:5018,39/5006,90 | Vol:0,42 | Regime:Range | Trend:Buy | Trades:0
+13/02/2026 17:52:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 19:32:00.000 | Info | DEBUG - EMA:5037,62/5023,48 | Vol:0,42 | Regime:Range | Trend:Buy | Trades:0
+13/02/2026 19:32:00.000 | Info | Volume trop petit: 0 < 1
+13/02/2026 21:12:00.000 | Info | DEBUG - EMA:5030,82/5028,22 | Vol:0,37 | Regime:Range | Trend:Buy | Trades:0
+13/02/2026 21:12:00.000 | Info | Volume trop petit: 0 < 1
+14/02/2026 00:00:00.000 | Info | Nouveau jour
+15/02/2026 00:00:00.000 | Info | Nouveau jour
+15/02/2026 23:56:00.000 | Info | DEBUG - EMA:5023,44/5027,40 | Vol:0,54 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 00:00:00.000 | Info | Nouveau jour
+16/02/2026 01:29:00.000 | Info | Volume trop petit: 0 < 1
+16/02/2026 01:36:00.000 | Info | DEBUG - EMA:5023,78/5022,47 | Vol:0,40 | Regime:Range | Trend:Buy | Trades:0
+16/02/2026 01:36:00.000 | Info | Volume trop petit: 0 < 1
+16/02/2026 03:16:00.000 | Info | DEBUG - EMA:5001,95/5014,91 | Vol:0,50 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 03:16:00.000 | Info | RR insuffisant: 1,96 < 2
+16/02/2026 04:56:00.000 | Info | DEBUG - EMA:4978,97/4994,32 | Vol:0,32 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 06:36:00.000 | Info | DEBUG - EMA:4989,88/4990,26 | Vol:0,29 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 06:39:00.000 | Info | Volume trop petit: 0 < 1
+16/02/2026 08:16:00.000 | Info | DEBUG - EMA:5003,49/4997,21 | Vol:0,51 | Regime:Range | Trend:Buy | Trades:0
+16/02/2026 08:16:00.000 | Info | Volume trop petit: 0 < 1
+16/02/2026 09:56:00.000 | Info | DEBUG - EMA:5012,81/5005,84 | Vol:0,32 | Regime:Range | Trend:Buy | Trades:0
+16/02/2026 09:56:00.000 | Info | Volume trop petit: 0 < 1
+16/02/2026 11:36:00.000 | Info | DEBUG - EMA:5004,44/5005,91 | Vol:0,16 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 13:16:00.000 | Info | DEBUG - EMA:5001,19/5003,19 | Vol:0,28 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 13:16:00.000 | Info | RR insuffisant: 1,98 < 2
+16/02/2026 14:56:00.000 | Info | DEBUG - EMA:4990,56/4996,78 | Vol:0,48 | Regime:Range | Trend:Sell | Trades:0
+16/02/2026 16:36:00.000 | Info | DEBUG - EMA:4981,70/4986,13 | Vol:0,35 | Regime:Downtrend | Trend:Sell | Trades:0
+16/02/2026 17:06:00.000 | Info | Volume trop petit: 0 < 1
+16/02/2026 18:16:00.000 | Info | DEBUG - EMA:4991,88/4989,63 | Vol:0,21 | Regime:Range | Trend:Buy | Trades:0
+16/02/2026 18:16:00.000 | Info | Volume trop petit: 0 < 1
+16/02/2026 23:27:00.000 | Info | DEBUG - EMA:4993,77/4992,46 | Vol:0,53 | Regime:Range | Trend:Buy | Trades:0
+16/02/2026 23:27:00.000 | Info | Volume trop petit: 0 < 1
+17/02/2026 00:00:00.000 | Info | Nouveau jour
+17/02/2026 01:07:00.000 | Info | DEBUG - EMA:4959,96/4979,25 | Vol:1,36 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 02:47:00.000 | Info | DEBUG - EMA:4962,72/4967,46 | Vol:0,30 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 02:47:00.000 | Info | RR insuffisant: 1,97 < 2
+17/02/2026 04:27:00.000 | Info | DEBUG - EMA:4955,01/4960,55 | Vol:0,31 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 06:07:00.000 | Info | DEBUG - EMA:4896,29/4929,11 | Vol:0,59 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 07:47:00.000 | Info | DEBUG - EMA:4911,60/4915,75 | Vol:0,47 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 07:47:00.000 | Info | RR insuffisant: 1,96 < 2
+17/02/2026 08:07:00.000 | Info | Volume trop petit: 0 < 1
+17/02/2026 09:27:00.000 | Info | DEBUG - EMA:4921,85/4919,80 | Vol:0,39 | Regime:Range | Trend:Buy | Trades:0
+17/02/2026 09:27:00.000 | Info | Volume trop petit: 0 < 1
+17/02/2026 11:07:00.000 | Info | DEBUG - EMA:4920,51/4921,88 | Vol:0,42 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 11:19:00.000 | Info | Volume trop petit: 0 < 1
+17/02/2026 12:47:00.000 | Info | DEBUG - EMA:4936,54/4929,17 | Vol:0,47 | Regime:Range | Trend:Buy | Trades:0
+17/02/2026 12:47:00.000 | Info | Volume trop petit: 0 < 1
+17/02/2026 14:27:00.000 | Info | DEBUG - EMA:4898,34/4914,78 | Vol:0,83 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 16:07:00.000 | Info | DEBUG - EMA:4872,99/4886,99 | Vol:1,04 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 17:47:00.000 | Info | DEBUG - EMA:4864,41/4876,05 | Vol:0,58 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 17:47:00.000 | Info | RR insuffisant: 1,98 < 2
+17/02/2026 18:36:00.000 | Info | Volume trop petit: 0 < 1
+17/02/2026 19:27:00.000 | Info | DEBUG - EMA:4891,48/4882,69 | Vol:0,50 | Regime:Range | Trend:Buy | Trades:0
+17/02/2026 19:27:00.000 | Info | Volume trop petit: 0 < 1
+17/02/2026 21:07:00.000 | Info | DEBUG - EMA:4880,23/4881,03 | Vol:0,51 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 23:49:00.000 | Info | DEBUG - EMA:4873,32/4877,52 | Vol:0,63 | Regime:Range | Trend:Sell | Trades:0
+17/02/2026 23:49:00.000 | Info | RR insuffisant: 1,99 < 2
+18/02/2026 00:00:00.000 | Info | Nouveau jour
+18/02/2026 00:56:00.000 | Info | Volume trop petit: 0 < 1
+18/02/2026 01:29:00.000 | Info | DEBUG - EMA:4882,61/4877,38 | Vol:0,43 | Regime:Range | Trend:Buy | Trades:0
+18/02/2026 01:29:00.000 | Info | Volume trop petit: 0 < 1
+18/02/2026 03:09:00.000 | Info | DEBUG - EMA:4905,08/4891,95 | Vol:0,40 | Regime:Range | Trend:Buy | Trades:0
+18/02/2026 03:09:00.000 | Info | Volume trop petit: 0 < 1
+18/02/2026 04:49:00.000 | Info | DEBUG - EMA:4929,70/4913,27 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:0
+18/02/2026 04:49:00.000 | Info | Volume trop petit: 0 < 1
+18/02/2026 06:29:00.000 | Info | DEBUG - EMA:4931,40/4925,78 | Vol:0,27 | Regime:Range | Trend:Buy | Trades:0
+18/02/2026 06:29:00.000 | Info | Volume trop petit: 0 < 1
+18/02/2026 08:09:00.000 | Info | DEBUG - EMA:4932,52/4930,73 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:0
+18/02/2026 08:09:00.000 | Info | Volume trop petit: 0 < 1
+18/02/2026 09:49:00.000 | Info | DEBUG - EMA:4919,76/4924,39 | Vol:0,22 | Regime:Range | Trend:Sell | Trades:0
+18/02/2026 09:49:00.000 | Info | RR insuffisant: 1,95 < 2
+18/02/2026 11:29:00.000 | Info | DEBUG - EMA:4915,61/4919,38 | Vol:0,22 | Regime:Range | Trend:Sell | Trades:0
+18/02/2026 12:19:00.000 | Info | Volume trop petit: 0 < 1
+18/02/2026 13:09:00.000 | Info | DEBUG - EMA:4935,92/4924,71 | Vol:0,77 | Regime:Downtrend | Trend:Buy | Trades:0
+18/02/2026 13:09:00.000 | Info | Volume trop petit: 0 < 1
+18/02/2026 14:49:00.000 | Info | DEBUG - EMA:4969,59/4949,11 | Vol:0,97 | Regime:Range | Trend:Buy | Trades:0
+18/02/2026 14:49:00.000 | Info | Volume trop petit: 0 < 1
+18/02/2026 16:29:00.000 | Info | DEBUG - EMA:4997,07/4980,54 | Vol:0,44 | Regime:Range | Trend:Buy | Trades:0
+18/02/2026 16:29:00.000 | Info | Volume trop petit: 0 < 1
+18/02/2026 18:09:00.000 | Info | DEBUG - EMA:4999,66/4992,84 | Vol:0,29 | Regime:Range | Trend:Buy | Trades:0
+18/02/2026 18:09:00.000 | Info | Volume trop petit: 0 < 1
+18/02/2026 19:49:00.000 | Info | DEBUG - EMA:4984,71/4989,16 | Vol:0,48 | Regime:Range | Trend:Sell | Trades:0
+18/02/2026 19:49:00.000 | Info | RR insuffisant: 1,97 < 2
+18/02/2026 21:29:00.000 | Info | DEBUG - EMA:4982,94/4984,80 | Vol:0,12 | Regime:Range | Trend:Sell | Trades:0
+18/02/2026 23:59:00.000 | Info | === BOT 2026 Arrete ===
+18/02/2026 23:59:00.000 | Info | Total Trades: 0
+18/02/2026 23:59:00.000 | Info | CBot instance [Algo 2026, XAUUSD, m1] stopped.

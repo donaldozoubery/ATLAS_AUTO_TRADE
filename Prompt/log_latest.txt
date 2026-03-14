@@ -1,0 +1,153 @@
+01/02/2026 00:00:00.000 | Info | CBot instance [Algo 2026, XAUUSD, m1] started.
+01/02/2026 23:01:00.000 | Info | === BOT 2026 Demarre ===
+01/02/2026 23:01:00.000 | Info | Mode: Intraday
+01/02/2026 23:01:00.000 | Info | Symbol: XAUUSD
+01/02/2026 23:01:00.000 | Info | Risk: 0,5%
+01/02/2026 23:01:00.000 | Info | ADX Threshold: 25
+01/02/2026 23:01:00.000 | Info | SL en Pips: 2
+01/02/2026 23:01:00.000 | Info | Max Daily Drawdown: 2%
+02/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=100
+02/02/2026 00:41:00.000 | Info | DEBUG - EMA:4819,89/4815,55 | Vol:2,55 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 02:21:00.000 | Info | DEBUG - EMA:4724,63/4756,34 | Vol:2,45 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 02:21:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,45 > 0,8
+02/02/2026 04:01:00.000 | Info | DEBUG - EMA:4678,34/4719,81 | Vol:2,34 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 05:41:00.000 | Info | DEBUG - EMA:4652,84/4684,23 | Vol:3,08 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 05:41:00.000 | Info | Pas de trade: Volatilite trop elevee - 3,08 > 0,8
+02/02/2026 07:21:00.000 | Info | DEBUG - EMA:4516,61/4573,91 | Vol:3,01 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 09:01:00.000 | Info | DEBUG - EMA:4628,12/4599,22 | Vol:2,24 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 09:01:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,24 > 0,8
+02/02/2026 10:41:00.000 | Info | DEBUG - EMA:4692,19/4656,87 | Vol:2,02 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 12:21:00.000 | Info | DEBUG - EMA:4760,82/4715,71 | Vol:1,62 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 12:21:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,62 > 0,8
+02/02/2026 14:01:00.000 | Info | DEBUG - EMA:4720,67/4731,81 | Vol:2,25 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 15:41:00.000 | Info | DEBUG - EMA:4702,56/4720,76 | Vol:3,08 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 15:41:00.000 | Info | Pas de trade: Volatilite trop elevee - 3,08 > 0,8
+02/02/2026 17:21:00.000 | Info | DEBUG - EMA:4680,76/4690,89 | Vol:1,85 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 19:01:00.000 | Info | DEBUG - EMA:4655,50/4670,09 | Vol:1,50 | Regime:Range | Trend:Sell | Trades:0
+02/02/2026 19:01:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,50 > 0,8
+02/02/2026 20:41:00.000 | Info | DEBUG - EMA:4671,95/4670,41 | Vol:1,49 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 23:23:00.000 | Info | DEBUG - EMA:4701,07/4679,80 | Vol:1,66 | Regime:Range | Trend:Buy | Trades:0
+02/02/2026 23:23:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,66 > 0,8
+03/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=100
+03/02/2026 01:03:00.000 | Info | DEBUG - EMA:4799,65/4749,64 | Vol:2,42 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 02:43:00.000 | Info | DEBUG - EMA:4791,87/4787,33 | Vol:2,30 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 02:43:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,30 > 0,8
+03/02/2026 04:23:00.000 | Info | DEBUG - EMA:4806,86/4791,91 | Vol:0,88 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 05:27:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+03/02/2026 06:03:00.000 | Info | DEBUG - EMA:4823,57/4810,67 | Vol:1,06 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 06:03:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,06 > 0,8
+03/02/2026 07:15:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+03/02/2026 07:43:00.000 | Info | DEBUG - EMA:4899,36/4857,94 | Vol:1,28 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 08:58:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+03/02/2026 09:23:00.000 | Info | DEBUG - EMA:4918,64/4899,26 | Vol:1,25 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 09:23:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,25 > 0,8
+03/02/2026 10:14:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+03/02/2026 11:03:00.000 | Info | DEBUG - EMA:4912,92/4909,02 | Vol:0,88 | Regime:Range | Trend:Buy | Trades:0
+03/02/2026 11:23:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+03/02/2026 11:23:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+03/02/2026 11:23:00.000 | Info | Tentative trade: SELL 1 lots | Entry:4894,1 SL:4894,120000000001 TP:4893,960000000001 | SL_PriceDist:0,020000000000436557 SL_Dollars:$0,016953175330109312
+03/02/2026 11:23:00.000 | Trade | Executing Market Order to Sell 1 XAUUSD (SL: 4894, TP: 4894)
+03/02/2026 11:23:00.000 | Trade | → Executing Market Order to Sell 1 XAUUSD (SL: 4894, TP: 4894) SUCCEEDED, Position PID1
+03/02/2026 11:23:00.000 | Info | TRADE EXECUTE: SELL 1 lots @ 4894,1 | Regime:Range Trend:Sell
+03/02/2026 12:43:00.000 | Info | DEBUG - EMA:4912,54/4910,81 | Vol:0,85 | Regime:Range | Trend:Buy | Trades:1
+03/02/2026 12:43:00.000 | Info | Pas de trade: Volatilite trop elevee - 0,85 > 0,8
+03/02/2026 13:46:00.000 | Info | PERTE - Pertes consecutives: 1
+03/02/2026 14:23:00.000 | Info | DEBUG - EMA:4922,88/4919,80 | Vol:1,33 | Regime:Range | Trend:Buy | Trades:1
+03/02/2026 16:03:00.000 | Info | DEBUG - EMA:4927,15/4922,48 | Vol:0,93 | Regime:Range | Trend:Buy | Trades:1
+03/02/2026 16:03:00.000 | Info | Pas de trade: Volatilite trop elevee - 0,93 > 0,8
+03/02/2026 17:43:00.000 | Info | DEBUG - EMA:4951,28/4944,28 | Vol:1,38 | Regime:Range | Trend:Buy | Trades:1
+03/02/2026 19:23:00.000 | Info | DEBUG - EMA:4911,92/4926,48 | Vol:1,25 | Regime:Range | Trend:Sell | Trades:1
+03/02/2026 19:23:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,25 > 0,8
+03/02/2026 21:03:00.000 | Info | DEBUG - EMA:4940,10/4932,32 | Vol:0,91 | Regime:Range | Trend:Buy | Trades:1
+03/02/2026 21:41:00.000 | Info | Arret drawdown: 44,36% > 2%
+03/02/2026 23:45:00.000 | Info | DEBUG - EMA:4939,26/4938,42 | Vol:0,84 | Regime:Range | Trend:Buy | Trades:1
+04/02/2026 00:00:00.000 | Info | Nouveau jour - PeakEquity=55,64
+04/02/2026 01:25:00.000 | Info | DEBUG - EMA:5021,64/4978,59 | Vol:1,44 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 03:05:00.000 | Info | DEBUG - EMA:5047,84/5022,60 | Vol:1,22 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 03:05:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,22 > 0,8
+04/02/2026 03:37:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 03:38:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 03:39:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 03:40:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 03:41:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 03:42:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 03:43:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 03:54:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 03:55:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 04:45:00.000 | Info | DEBUG - EMA:5066,87/5048,96 | Vol:0,51 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 04:48:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 04:50:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 04:51:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 04:52:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 04:53:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 04:54:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 04:55:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 04:57:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 04:58:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 04:59:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 05:00:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 05:07:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 05:10:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 05:13:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 05:18:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 05:36:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 06:25:00.000 | Info | DEBUG - EMA:5069,44/5065,41 | Vol:0,97 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 06:25:00.000 | Info | Pas de trade: Volatilite trop elevee - 0,97 > 0,8
+04/02/2026 06:48:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 06:49:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 06:50:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 06:51:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 06:54:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 07:25:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 07:26:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 07:27:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 07:28:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 07:29:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 07:30:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 07:31:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 07:32:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 07:54:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 07:56:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 07:57:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 08:05:00.000 | Info | DEBUG - EMA:5081,08/5072,41 | Vol:0,73 | Regime:Range | Trend:Buy | Trades:0
+04/02/2026 08:37:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 08:38:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 09:13:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 09:14:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 09:15:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 09:16:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 09:17:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 09:18:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 09:19:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 09:20:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 09:21:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 09:21:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+04/02/2026 09:21:00.000 | Info | Tentative trade: SELL 1 lots | Entry:5065,33 SL:5065,35 TP:5065,1900000000005 | SL_PriceDist:0,020000000000436557 SL_Dollars:$0,016898885518868926
+04/02/2026 09:21:00.000 | Trade | Executing Market Order to Sell 1 XAUUSD (SL: 5065, TP: 5065)
+04/02/2026 09:21:00.000 | Trade | → Executing Market Order to Sell 1 XAUUSD (SL: 5065, TP: 5065) SUCCEEDED, Position PID2
+04/02/2026 09:21:00.000 | Info | TRADE EXECUTE: SELL 1 lots @ 5065,33 | Regime:Range Trend:Sell
+04/02/2026 09:45:00.000 | Info | DEBUG - EMA:5064,28/5071,30 | Vol:0,93 | Regime:Range | Trend:Sell | Trades:1
+04/02/2026 09:45:00.000 | Info | Pas de trade: Volatilite trop elevee - 0,93 > 0,8
+04/02/2026 11:18:00.000 | Info | GAIN - Pertes consecutives reset
+04/02/2026 11:25:00.000 | Info | DEBUG - EMA:5042,55/5056,58 | Vol:1,16 | Regime:Range | Trend:Sell | Trades:1
+04/02/2026 11:54:00.000 | Info | DEBUG SL: Pips=2 Distance=0,02
+04/02/2026 11:54:00.000 | Info | Volume Fixe: 0,01 lots = 1 units
+04/02/2026 11:54:00.000 | Info | Tentative trade: SELL 1 lots | Entry:5045,92 SL:5045,9400000000005 TP:5045,780000000001 | SL_PriceDist:0,020000000000436557 SL_Dollars:$0,016919328641408837
+04/02/2026 11:54:00.000 | Trade | Executing Market Order to Sell 1 XAUUSD (SL: 5046, TP: 5046)
+04/02/2026 11:54:00.000 | Trade | → Executing Market Order to Sell 1 XAUUSD (SL: 5046, TP: 5046) SUCCEEDED, Position PID3
+04/02/2026 11:54:00.000 | Info | TRADE EXECUTE: SELL 1 lots @ 5045,92 | Regime:Range Trend:Sell
+04/02/2026 13:05:00.000 | Info | DEBUG - EMA:5047,31/5049,90 | Vol:1,13 | Regime:Range | Trend:Sell | Trades:2
+04/02/2026 13:05:00.000 | Info | Pas de trade: Volatilite trop elevee - 1,13 > 0,8
+04/02/2026 14:38:00.000 | Info | GAIN - Pertes consecutives reset
+04/02/2026 14:45:00.000 | Info | DEBUG - EMA:5022,17/5040,09 | Vol:2,83 | Regime:Range | Trend:Sell | Trades:2
+04/02/2026 16:25:00.000 | Info | DEBUG - EMA:4926,10/4978,19 | Vol:2,12 | Regime:Range | Trend:Sell | Trades:2
+04/02/2026 16:25:00.000 | Info | Pas de trade: Volatilite trop elevee - 2,12 > 0,8
+04/02/2026 18:05:00.000 | Info | DEBUG - EMA:4902,24/4931,89 | Vol:1,77 | Regime:Range | Trend:Sell | Trades:2
+04/02/2026 19:45:00.000 | Info | DEBUG - EMA:4933,77/4929,65 | Vol:0,71 | Regime:Range | Trend:Buy | Trades:2
+04/02/2026 19:45:00.000 | Info | Range etroit - pas de trade
+04/02/2026 21:25:00.000 | Info | DEBUG - EMA:4945,89/4937,22 | Vol:0,58 | Regime:Range | Trend:Buy | Trades:2
+04/02/2026 23:59:00.000 | Info | === BOT 2026 Arrete ===
+04/02/2026 23:59:00.000 | Info | Total Trades: 3
+04/02/2026 23:59:00.000 | Info | === TRADE HISTORY ===
+04/02/2026 23:59:00.000 | Info | Total: 3, Wins: 0, Losses: 0, WinRate: 0,0%
+04/02/2026 23:59:00.000 | Info | CBot instance [Algo 2026, XAUUSD, m1] stopped.

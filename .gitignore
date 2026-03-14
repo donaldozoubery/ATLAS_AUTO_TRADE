@@ -3,6 +3,29 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# C# / .NET
+bin/
+obj/
+*.dll
+*.pdb
+*.user
+*.suo
+*.cache
+*.log
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Python ML
+*.pkl
+*.h5
+*.pt
+__pycache__/
+
 # C extensions
 *.so
 

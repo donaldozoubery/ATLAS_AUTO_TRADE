@@ -1,0 +1,19 @@
+{
+  "name": "algo2026-investor-api",
+  "version": "1.0.0",
+  "description": "API REST lecture seule pour investisseurs (Algo2026 via cTrader Open API)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "@reiryoku/ctrader-layer": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
+
